@@ -1,0 +1,24 @@
+nohup: ignoring input
+50/1140 done, 0.4 min elapsed
+100/1140 done, 0.7 min elapsed
+150/1140 done, 1.1 min elapsed
+200/1140 done, 1.4 min elapsed
+250/1140 done, 1.8 min elapsed
+300/1140 done, 2.1 min elapsed
+350/1140 done, 2.4 min elapsed
+400/1140 done, 2.8 min elapsed
+450/1140 done, 3.1 min elapsed
+500/1140 done, 3.4 min elapsed
+550/1140 done, 3.8 min elapsed
+600/1140 done, 4.2 min elapsed
+650/1140 done, 4.5 min elapsed
+700/1140 done, 4.9 min elapsed
+750/1140 done, 5.3 min elapsed
+800/1140 done, 5.8 min elapsed
+850/1140 done, 6.1 min elapsed
+900/1140 done, 6.2 min elapsed
+950/1140 done, 6.4 min elapsed
+1000/1140 done, 6.5 min elapsed
+1050/1140 done, 6.7 min elapsed
+1100/1140 done, 6.9 min elapsed
+finished qwen25_32b (greedy): 1140/1140 rows in data/runs_scale/qwen25_32b_greedy

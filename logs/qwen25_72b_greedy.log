@@ -1,0 +1,23 @@
+50/1140 done, 0.8 min elapsed
+100/1140 done, 1.6 min elapsed
+150/1140 done, 2.4 min elapsed
+200/1140 done, 3.3 min elapsed
+250/1140 done, 4.1 min elapsed
+300/1140 done, 4.8 min elapsed
+350/1140 done, 5.5 min elapsed
+400/1140 done, 6.2 min elapsed
+450/1140 done, 7.1 min elapsed
+500/1140 done, 8.0 min elapsed
+550/1140 done, 8.7 min elapsed
+600/1140 done, 9.5 min elapsed
+650/1140 done, 10.3 min elapsed
+700/1140 done, 11.1 min elapsed
+750/1140 done, 12.0 min elapsed
+800/1140 done, 12.7 min elapsed
+850/1140 done, 13.1 min elapsed
+900/1140 done, 13.4 min elapsed
+950/1140 done, 13.7 min elapsed
+1000/1140 done, 14.1 min elapsed
+1050/1140 done, 14.4 min elapsed
+1100/1140 done, 14.7 min elapsed
+finished qwen25_72b (greedy): 1140/1140 rows in data/runs_scale/qwen25_72b_greedy

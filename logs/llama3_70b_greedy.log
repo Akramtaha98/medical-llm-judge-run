@@ -1,0 +1,23 @@
+50/1140 done, 0.8 min elapsed
+100/1140 done, 1.5 min elapsed
+150/1140 done, 2.0 min elapsed
+200/1140 done, 2.4 min elapsed
+250/1140 done, 2.7 min elapsed
+300/1140 done, 3.0 min elapsed
+350/1140 done, 3.6 min elapsed
+400/1140 done, 4.3 min elapsed
+450/1140 done, 5.1 min elapsed
+500/1140 done, 6.0 min elapsed
+550/1140 done, 6.7 min elapsed
+600/1140 done, 7.5 min elapsed
+650/1140 done, 8.2 min elapsed
+700/1140 done, 9.0 min elapsed
+750/1140 done, 9.9 min elapsed
+800/1140 done, 10.7 min elapsed
+850/1140 done, 11.5 min elapsed
+900/1140 done, 12.2 min elapsed
+950/1140 done, 12.9 min elapsed
+1000/1140 done, 13.7 min elapsed
+1050/1140 done, 14.4 min elapsed
+1100/1140 done, 15.2 min elapsed
+finished llama3_70b (greedy): 1140/1140 rows in data/runs_scale/llama3_70b_greedy
