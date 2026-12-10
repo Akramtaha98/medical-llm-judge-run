@@ -104,8 +104,29 @@ python code/analysis_exclusion.py data
 
 Model file hashes: Llama `8ba9baf3...`, Qwen `dfce12e3...` (full values in the run manifests). Runs use fixed seeds, but other hardware or builds can change individual outputs.
 
+## Additional analyses (exploratory, added after the primary analysis)
+
+**NLI verifier baseline.** A public passage-to-claim NLI cross-encoder (DeBERTa-v3-large, revision pinned in the output) scored the same frozen claims. The threshold was fixed on the 44 labelled development claims only.
+
+```bash
+pip install torch transformers sentencepiece protobuf scipy   # separate venv; CPU or MPS/CUDA
+python code/nli_baseline.py --out data/results_nli.json
+```
+
+**Scale ablation on one H200.** Larger judges (Llama 3 70B, Qwen2.5 72B and 32B, Q4_K_M) on the same items, prompts, seeds and parser. The analysis was specified before the run in `notes/scale_ablation_plan.md`.
+
+```bash
+./setup_h200.sh                 # once: CUDA build of llama-cpp-python 0.3.38 (needs nvcc)
+./get_models_scale.sh           # ~110 GB download, pinned revisions, writes data/models/MODEL_SHA256_scale.txt
+./run_scale_h200.sh pilot       # 5 claims per judge: timing and label sanity check
+nohup ./run_scale_h200.sh > logs/scale_all.log 2>&1 &   # full run, resumable; expect 10,260 sampled and 3,420 greedy rows
+```
+
+The script ends by running `code/analysis_scale.py`, which writes `data/results_scale.json`. Run it again on its own with `--pairs llama3_70b:llama3_8b,qwen25_72b:qwen25_7b,qwen25_32b:qwen25_7b`.
+
 ## Notes on scope and honesty
 
+- `nli_baseline.py` and `analysis_scale.py` are exploratory and were added after the primary analysis.
 - `analysis_extra.py` (error-type, miss-overlap and per-generator analyses) was written after the primary analysis and is exploratory.
 - One post-freeze audit observation (claim `A-NIDDK-0000162-3-02`) is reported in the paper. Frozen labels were not changed.
 - Set B was built by one member of the study team, so its edits may not match naturally occurring errors.
