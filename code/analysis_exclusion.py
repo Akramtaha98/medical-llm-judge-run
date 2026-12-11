@@ -14,17 +14,19 @@ def cp(k, n, a=0.05):
     hi = 1.0 if k == n else beta.ppf(1 - a / 2, k + 1, n - k)
     return float(lo), float(hi)
 gold = pd.read_csv(f"{D}/labels/gold.csv"); ex = pd.read_csv(f"{D}/labels/gold_excluded.csv")
+n_unassessable_excl = int((ex["final_label_if_scored"] == "unassessable").sum())
+ex = ex[ex["final_label_if_scored"] != "unassessable"].copy()  # unassessable claims are not scored (same rule as gold.csv)
 ex["y"] = (ex["final_label_if_scored"] == "unsupported").astype(int)
 gA = gold[(gold["set"] == "A") & (gold["final_label"] != "unassessable")]
 gA = gA.assign(y=(gA["final_label"] == "unsupported").astype(int))
 yA = dict(zip(gA["claim_id"], gA["y"])); yE = dict(zip(ex["claim_id"], ex["y"]))
 S = pd.concat([pd.read_json(f"{D}/runs/sampled_all.jsonl", lines=True), pd.read_json(f"{D}/runs_excl17/sampled_all.jsonl", lines=True)])
 G = pd.concat([pd.read_json(f"{D}/runs/greedy_all.jsonl", lines=True), pd.read_json(f"{D}/runs_excl17/greedy_all.jsonl", lines=True)])
-out = {"n_excluded": len(ex), "n_excluded_unsupported": int(ex["y"].sum()), "n_set_a_scored": len(gA), "n_set_a_unsupported": int(gA["y"].sum())}
+out = {"n_excluded": len(ex) + n_unassessable_excl, "n_excluded_unassessable": n_unassessable_excl, "n_excluded_scored": len(ex), "n_excluded_unsupported": int(ex["y"].sum()), "n_set_a_scored": len(gA), "n_set_a_unsupported": int(gA["y"].sum())}
 for j in ["llama3_8b", "qwen25_7b"]:
     s = S[(S.judge_id == j)]; r = {}
     ref = s[(s.prompt_id == "P1") & (s.seed == 17)].set_index("claim_id")["parsed_label"]
-    for name, ids, ymap in [("excluded17", list(yE), yE), ("setA_scored180", list(yA), yA), ("setA_restored197", list(yA) + list(yE), {**yA, **yE})]:
+    for name, ids, ymap in [("excluded17", list(yE), yE), ("setA_scored180", list(yA), yA), ("setA_restored196", list(yA) + list(yE), {**yA, **yE})]:
         pos = [c for c in ids if ymap[c] == 1]; neg = [c for c in ids if ymap[c] == 0]
         tp = sum(ref.get(c) == "UNSUPPORTED" for c in pos); fp = sum(ref.get(c) == "UNSUPPORTED" for c in neg)
         allsup = 0
