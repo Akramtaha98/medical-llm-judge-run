@@ -44,8 +44,12 @@ if [ "${1:-}" != "judges" ]; then nli; fi
 source $LL_ENV
 both(){ python3 code/run_judges.py --judge "$1" --model-path "$2" --items $RT/items_test.csv --out "$OUT/$1_sampled" --n-ctx $CTX > logs/rt_$1_sampled.log 2>&1
         python3 code/run_judges.py --judge "$1" --model-path "$2" --items $RT/items_test.csv --out "$OUT/$1_greedy" --arm greedy --n-ctx $CTX > logs/rt_$1_greedy.log 2>&1; }
-both llama3_8b $L8 & both qwen25_7b $Q7 & both llama3_70b $L70 & both qwen25_72b $Q72 & wait   # 8+7+43+47 GB in 141 GB
-both qwen25_32b $Q32
+if [ "${SEQ:-0}" = "1" ]; then   # one job at a time (use if the GPU has less than ~120 GB free)
+  for s in "llama3_8b $L8" "qwen25_7b $Q7" "qwen25_32b $Q32" "llama3_70b $L70" "qwen25_72b $Q72"; do both $s; done
+else
+  both llama3_8b $L8 & both qwen25_7b $Q7 & both llama3_70b $L70 & both qwen25_72b $Q72 & wait   # 8+7+43+47 GB in 141 GB
+  both qwen25_32b $Q32
+fi
 cat $OUT/*_sampled > $OUT/sampled_all.jsonl; cat $OUT/*_greedy > $OUT/greedy_all.jsonl
 wc -l $OUT/sampled_all.jsonl $OUT/greedy_all.jsonl   # expect 26010 and 8670 (5 judges x 578 claims x 9 and x 3)
 python3 code/analysis_ragtruth.py --dir $RT --nli deberta,bart --out data/results_ragtruth.json
