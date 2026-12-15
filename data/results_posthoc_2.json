@@ -1,0 +1,354 @@
+{
+  "note": "post hoc, exploratory; Set B reference condition; no new inference",
+  "referral_reviewer_accuracy": [
+    {
+      "reviewer_accuracy": 0.7,
+      "expected_missed": 16.7,
+      "expected_sensitivity": 0.836,
+      "expected_false_alarms": 8.1,
+      "expected_specificity": 0.917
+    },
+    {
+      "reviewer_accuracy": 0.8,
+      "expected_missed": 13.8,
+      "expected_sensitivity": 0.865,
+      "expected_false_alarms": 5.4,
+      "expected_specificity": 0.945
+    },
+    {
+      "reviewer_accuracy": 0.9,
+      "expected_missed": 10.9,
+      "expected_sensitivity": 0.893,
+      "expected_false_alarms": 2.7,
+      "expected_specificity": 0.972
+    },
+    {
+      "reviewer_accuracy": 0.95,
+      "expected_missed": 9.45,
+      "expected_sensitivity": 0.907,
+      "expected_false_alarms": 1.35,
+      "expected_specificity": 0.986
+    },
+    {
+      "reviewer_accuracy": 1.0,
+      "expected_missed": 8.0,
+      "expected_sensitivity": 0.922,
+      "expected_false_alarms": 0.0,
+      "expected_specificity": 1.0
+    }
+  ],
+  "combined_rules_ci": {
+    "qwen7b_alone": {
+      "sensitivity": 0.765,
+      "sens_ci": [
+        0.683,
+        0.843
+      ],
+      "specificity": 1.0,
+      "spec_ci": [
+        1.0,
+        1.0
+      ],
+      "missed": 24,
+      "missed_ci": [
+        16.0,
+        32.0
+      ]
+    },
+    "qwen7b_or_nli": {
+      "sensitivity": 0.922,
+      "sens_ci": [
+        0.87,
+        0.97
+      ],
+      "specificity": 0.724,
+      "spec_ci": [
+        0.636,
+        0.808
+      ],
+      "paired_sens_gain_vs_qwen": 0.157,
+      "paired_sens_gain_ci": [
+        0.088,
+        0.228
+      ]
+    },
+    "referral_qwen_vs_nli": {
+      "referred": 56,
+      "share": 0.28,
+      "share_ci": [
+        0.225,
+        0.34
+      ],
+      "referred_unsupported": 29,
+      "referred_supported": 27,
+      "auto_accepted_unsupported": 8,
+      "auto_rejected_supported": 0
+    },
+    "ideal_review": {
+      "missed": 8,
+      "missed_ci": [
+        3.0,
+        13.0
+      ],
+      "reduction_vs_qwen": 16,
+      "reduction_ci": [
+        9.0,
+        23.0
+      ],
+      "sensitivity": 0.922
+    },
+    "random_review_same_share": {
+      "expected_missed": 17.28,
+      "simulated_missed_median": 17.0,
+      "simulated_95pct_interval": [
+        13.0,
+        21.0
+      ],
+      "disagreement_minus_random_expected": -9.28,
+      "disagreement_minus_random_ci": [
+        -14.16,
+        -4.434
+      ]
+    },
+    "referral_qwen_vs_llama8b": {
+      "referred": 21,
+      "share": 0.105,
+      "share_ci": [
+        0.065,
+        0.145
+      ],
+      "auto_accepted_unsupported": 23
+    }
+  },
+  "pair_contrasts": {
+    "qwen25_7b_minus_llama3_8b": {
+      "difference": 0.184,
+      "ci95": [
+        0.102,
+        0.265
+      ],
+      "a_only_correct": 19,
+      "b_only_correct": 1
+    },
+    "llama3_70b_minus_llama3_8b": {
+      "difference": 0.235,
+      "ci95": [
+        0.152,
+        0.323
+      ],
+      "a_only_correct": 24,
+      "b_only_correct": 1
+    },
+    "qwen25_72b_minus_qwen25_7b": {
+      "difference": 0.031,
+      "ci95": [
+        -0.041,
+        0.103
+      ],
+      "a_only_correct": 8,
+      "b_only_correct": 5
+    },
+    "qwen25_32b_minus_qwen25_7b": {
+      "difference": 0.02,
+      "ci95": [
+        -0.041,
+        0.082
+      ],
+      "a_only_correct": 6,
+      "b_only_correct": 4
+    },
+    "nli_minus_qwen25_7b": {
+      "difference": -0.245,
+      "ci95": [
+        -0.361,
+        -0.124
+      ],
+      "a_only_correct": 9,
+      "b_only_correct": 33
+    },
+    "llama3_70b_minus_qwen25_72b": {
+      "difference": 0.02,
+      "ci95": [
+        -0.061,
+        0.1
+      ],
+      "a_only_correct": 9,
+      "b_only_correct": 7
+    }
+  },
+  "scaling_difference_in_gains": {
+    "sensitivity": {
+      "llama_70b_minus_8b": 0.216,
+      "llama_ci": [
+        0.129,
+        0.31
+      ],
+      "qwen_72b_minus_7b": 0.02,
+      "qwen_ci": [
+        -0.049,
+        0.089
+      ],
+      "difference_in_gains": 0.196,
+      "difference_ci": [
+        0.088,
+        0.304
+      ]
+    },
+    "specificity": {
+      "llama_70b_minus_8b": 0.01,
+      "llama_ci": [
+        0.0,
+        0.031
+      ],
+      "qwen_72b_minus_7b": 0.0,
+      "qwen_ci": [
+        0.0,
+        0.0
+      ],
+      "difference_in_gains": 0.01,
+      "difference_ci": [
+        0.0,
+        0.031
+      ]
+    }
+  },
+  "prevalence_sensitivity": [
+    {
+      "prevalence": 0.01,
+      "qwen7b_alone": {
+        "missed_per_1000": 2.4,
+        "false_alarms_per_1000": 0.0,
+        "ppv": 1.0
+      },
+      "qwen7b_or_nli": {
+        "missed_per_1000": 0.8,
+        "false_alarms_per_1000": 272.8,
+        "ppv": 0.033
+      },
+      "referral": {
+        "referred_per_1000": 275.6,
+        "missed_per_1000_ideal_review": 0.8,
+        "missed_per_1000_qwen_alone": 2.4
+      }
+    },
+    {
+      "prevalence": 0.05,
+      "qwen7b_alone": {
+        "missed_per_1000": 11.8,
+        "false_alarms_per_1000": 0.0,
+        "ppv": 1.0
+      },
+      "qwen7b_or_nli": {
+        "missed_per_1000": 3.9,
+        "false_alarms_per_1000": 261.7,
+        "ppv": 0.15
+      },
+      "referral": {
+        "referred_per_1000": 276.0,
+        "missed_per_1000_ideal_review": 3.9,
+        "missed_per_1000_qwen_alone": 11.8
+      }
+    },
+    {
+      "prevalence": 0.1,
+      "qwen7b_alone": {
+        "missed_per_1000": 23.5,
+        "false_alarms_per_1000": 0.0,
+        "ppv": 1.0
+      },
+      "qwen7b_or_nli": {
+        "missed_per_1000": 7.8,
+        "false_alarms_per_1000": 248.0,
+        "ppv": 0.271
+      },
+      "referral": {
+        "referred_per_1000": 276.4,
+        "missed_per_1000_ideal_review": 7.8,
+        "missed_per_1000_qwen_alone": 23.5
+      }
+    },
+    {
+      "prevalence": 0.25,
+      "qwen7b_alone": {
+        "missed_per_1000": 58.8,
+        "false_alarms_per_1000": 0.0,
+        "ppv": 1.0
+      },
+      "qwen7b_or_nli": {
+        "missed_per_1000": 19.6,
+        "false_alarms_per_1000": 206.6,
+        "ppv": 0.527
+      },
+      "referral": {
+        "referred_per_1000": 277.7,
+        "missed_per_1000_ideal_review": 19.6,
+        "missed_per_1000_qwen_alone": 58.8
+      }
+    },
+    {
+      "prevalence": 0.5,
+      "qwen7b_alone": {
+        "missed_per_1000": 117.6,
+        "false_alarms_per_1000": 0.0,
+        "ppv": 1.0
+      },
+      "qwen7b_or_nli": {
+        "missed_per_1000": 39.2,
+        "false_alarms_per_1000": 137.8,
+        "ppv": 0.77
+      },
+      "referral": {
+        "referred_per_1000": 279.9,
+        "missed_per_1000_ideal_review": 39.2,
+        "missed_per_1000_qwen_alone": 117.6
+      }
+    }
+  ],
+  "latency_s": {
+    "sampled_all": {
+      "n": 6840,
+      "median": 0.075,
+      "q1": 0.071,
+      "q3": 0.797,
+      "p95": 1.325,
+      "mean": 0.392,
+      "max": 1.92
+    },
+    "greedy_all": {
+      "n": 2280,
+      "median": 1.033,
+      "q1": 0.826,
+      "q3": 1.245,
+      "p95": 1.501,
+      "mean": 1.052,
+      "max": 2.15
+    },
+    "sampled_seed_17": {
+      "n": 2280,
+      "median": 1.007,
+      "q1": 0.797,
+      "q3": 1.228,
+      "p95": 1.495,
+      "mean": 1.031,
+      "max": 1.92
+    },
+    "sampled_seed_29": {
+      "n": 2280,
+      "median": 0.072,
+      "q1": 0.07,
+      "q3": 0.074,
+      "p95": 0.08,
+      "mean": 0.073,
+      "max": 0.11
+    },
+    "sampled_seed_43": {
+      "n": 2280,
+      "median": 0.073,
+      "q1": 0.071,
+      "q3": 0.076,
+      "p95": 0.08,
+      "mean": 0.074,
+      "max": 0.1
+    }
+  }
+}

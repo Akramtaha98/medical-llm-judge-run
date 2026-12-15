@@ -28,6 +28,13 @@ This file records analyses added after the primary analysis and after the protoc
 - Also changed: manuscript title; Table 1 (working files) moved to the supplement; amendment table added to the supplement.
 - Limits: chosen after all judge outputs were known; exploratory; Set B is about half unsupported, so referral shares do not transfer to natural prevalence.
 
+## 4. Second set of post hoc analyses of stored predictions (2026-12-15)
+- Code: `code/analysis_posthoc_2.py`; output: `data/results_posthoc_2.json`. No model was run. Chosen after all judge outputs were known; exploratory; not adjusted for multiplicity.
+- Reviewer-accuracy calculation for the Qwen 7B / NLI referral rule (reviewer correct with probability a for both classes, independent errors), random-review baseline (same referral share, error-free reviewer), question-level bootstrap intervals (2,000 draws within source strata) for the Qwen-or-NLI rule, the referral share and the reduction in missed claims.
+- Paired contrasts in pair accuracy; difference in sensitivity gains between Llama (8B to 70B) and Qwen (7B to 72B); prevalence sensitivity (Set B conditional rates applied to 1% to 50% unsupported share); latency statistics by arm and seed.
+- Latency note: calls ran in the order claim, prompt, seed; the first seed of each prompt took about 1.0 s and the later seeds about 0.07 s, consistent with prompt reuse in the backend; cache hits were not logged.
+- Result summary: disagreement review left 8 missed (95% CI 3 to 13) against 24 (16 to 32) for Qwen alone and 17.28 expected under random review of the same 28.0% share; difference in scaling gains 0.196 (0.088 to 0.304).
+
 ## Open integrity items (not changed)
 - `data/models/MODEL_SHA256_scale.txt` lists 8 of the 18 downloaded model files; rerun `sha256sum` on the server over all 18 files to complete it.
 - Freeze-hash mismatches in `data/FREEZE.json`, explained (checked 2026-12-15; neither file was edited): `data/corpus/selected.csv` reproduces the frozen hash when its CRLF line endings are read as LF; `writing/4_notes/protocol_amendments.md` reproduces it when Amendment 6 (appended 2026-11-27) is removed, keeping one trailing newline. The other 16 files match byte for byte.
