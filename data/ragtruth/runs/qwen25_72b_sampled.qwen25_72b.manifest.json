@@ -1,0 +1,15 @@
+{
+  "judge_id": "qwen25_72b",
+  "model_path": "qwen2.5-72b-instruct-q4_k_m-00001-of-00012.gguf",
+  "sha256": "3531a90691b5f4edb4bdf488246d72ce0b5d40cacfab1489718a662cec386e43",
+  "arm": "sampled",
+  "temperature": 0.3,
+  "top_p": 0.9,
+  "max_tokens": 8,
+  "stop": [
+    "\n"
+  ],
+  "n_ctx": 8192,
+  "llama_cpp_python": "0.3.38",
+  "started": "2026-12-15T15:27:42"
+}

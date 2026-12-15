@@ -1,0 +1,36 @@
+{
+ "seed": 20261215,
+ "min_words": 5,
+ "response_sha256": "e4c2e4ac24fff676d8984cc61c35d791612fadc58015335d97dd632375e18073",
+ "source_info_sha256": "0dffc26ea9f3c1c3d7c7e8336b56ef1646e3cec876edffcca3c9c624d12d578b",
+ "test": {
+  "natural_pool": {
+   "unsupported": 289,
+   "supported": 4906
+  },
+  "natural_unsupported_share": 0.05563041385948027,
+  "dropped": {
+   "refusal_like": 104,
+   "short": 1648,
+   "implicit_true_only": 54
+  },
+  "n_unsupported": 289,
+  "n_supported": 289,
+  "n_sources": 135
+ },
+ "dev": {
+  "natural_pool": {
+   "unsupported": 2605,
+   "supported": 29100
+  },
+  "natural_unsupported_share": 0.08216369657782684,
+  "dropped": {
+   "short": 12741,
+   "refusal_like": 785,
+   "implicit_true_only": 798
+  },
+  "n_unsupported": 100,
+  "n_supported": 100,
+  "n_sources": 171
+ }
+}

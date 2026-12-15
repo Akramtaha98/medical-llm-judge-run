@@ -1,0 +1,579 @@
+claim_id,label,source_id,response_model,label_types
+RT-12525-00,supported,14405,llama-2-7b-chat,
+RT-13070-03,unsupported,15097,mistral-7B-instruct,Evident Baseless Info
+RT-12695-11,unsupported,14433,llama-2-70b-chat,Evident Baseless Info
+RT-12449-04,supported,14392,llama-2-70b-chat,
+RT-13107-15,unsupported,15103,llama-2-7b-chat,Evident Baseless Info
+RT-13155-11,unsupported,15111,llama-2-7b-chat,Evident Baseless Info
+RT-15009-03,supported,15422,llama-2-7b-chat,
+RT-16773-00,supported,12287,llama-2-7b-chat,
+RT-16665-02,supported,12269,llama-2-7b-chat,
+RT-13105-18,unsupported,15103,gpt-3.5-turbo-0613,Evident Baseless Info
+RT-17060-01,supported,12335,mistral-7B-instruct,
+RT-16421-18,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-16420-09,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-12902-00,supported,14468,mistral-7B-instruct,
+RT-14690-00,supported,15369,mistral-7B-instruct,
+RT-16418-09,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-17255-06,unsupported,12367,llama-2-70b-chat,Evident Baseless Info
+RT-16880-02,supported,12305,mistral-7B-instruct,
+RT-15345-14,unsupported,15478,llama-2-7b-chat,Evident Baseless Info
+RT-16511-05,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-14354-04,supported,15313,mistral-7B-instruct,
+RT-13108-00,supported,15103,llama-2-13b-chat,
+RT-16151-00,supported,12182,llama-2-70b-chat,
+RT-14056-13,supported,15262,llama-2-13b-chat,
+RT-13137-18,unsupported,15108,llama-2-7b-chat,Evident Baseless Info
+RT-15009-00,supported,15422,llama-2-7b-chat,
+RT-17251-02,supported,12367,gpt-3.5-turbo-0613,
+RT-17063-09,supported,12335,llama-2-70b-chat,
+RT-15753-04,unsupported,15546,llama-2-7b-chat,Evident Baseless Info
+RT-14752-07,supported,15379,llama-2-13b-chat,
+RT-15106-12,unsupported,15438,llama-2-13b-chat,Evident Baseless Info
+RT-16511-16,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-13563-16,supported,15180,llama-2-7b-chat,
+RT-13136-12,unsupported,15108,mistral-7B-instruct,Evident Baseless Info
+RT-16418-05,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-11908-01,unsupported,14300,llama-2-13b-chat,Evident Baseless Info
+RT-15903-12,supported,15572,llama-2-7b-chat,
+RT-14290-08,unsupported,15301,llama-2-13b-chat,Evident Baseless Info
+RT-16421-22,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-16853-00,supported,12300,llama-2-70b-chat,
+RT-15556-20,supported,15513,llama-2-13b-chat,
+RT-13161-17,unsupported,15112,llama-2-7b-chat,Evident Baseless Info
+RT-14690-18,unsupported,15369,mistral-7B-instruct,Evident Baseless Info
+RT-17253-08,supported,12367,llama-2-7b-chat,
+RT-16798-13,unsupported,12291,llama-2-13b-chat,Evident Baseless Info
+RT-13136-10,unsupported,15108,mistral-7B-instruct,Evident Baseless Info
+RT-16509-12,unsupported,12243,llama-2-7b-chat,Evident Baseless Info
+RT-13917-02,unsupported,15239,llama-2-7b-chat,Evident Conflict
+RT-16880-10,supported,12305,mistral-7B-instruct,
+RT-13162-06,supported,15112,llama-2-13b-chat,
+RT-16563-12,supported,12252,llama-2-7b-chat,
+RT-12299-04,supported,14366,llama-2-70b-chat,
+RT-15777-23,unsupported,15550,llama-2-7b-chat,Evident Baseless Info
+RT-12297-06,unsupported,14366,llama-2-7b-chat,Evident Conflict
+RT-14357-04,supported,15313,llama-2-70b-chat,
+RT-14324-03,unsupported,15308,mistral-7B-instruct,Evident Baseless Info
+RT-14007-05,unsupported,15254,llama-2-7b-chat,Evident Baseless Info
+RT-12435-19,supported,14390,llama-2-7b-chat,
+RT-14692-02,supported,15369,llama-2-13b-chat,
+RT-12258-03,supported,14360,gpt-4-0613,
+RT-15557-13,unsupported,15513,llama-2-70b-chat,Evident Baseless Info
+RT-12260-10,unsupported,14360,mistral-7B-instruct,Evident Baseless Info
+RT-16419-12,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-12046-14,unsupported,14323,llama-2-13b-chat,Evident Baseless Info
+RT-16688-01,supported,12273,mistral-7B-instruct,
+RT-14369-09,supported,15315,llama-2-70b-chat,
+RT-14397-04,unsupported,15320,llama-2-7b-chat,Evident Baseless Info
+RT-15554-02,supported,15513,mistral-7B-instruct,
+RT-16419-15,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-14133-03,unsupported,15275,llama-2-7b-chat,Evident Baseless Info
+RT-16421-14,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-17573-03,supported,12423,llama-2-70b-chat,
+RT-14511-02,unsupported,15339,llama-2-7b-chat,Evident Baseless Info
+RT-14860-04,unsupported,15397,llama-2-13b-chat,Evident Baseless Info
+RT-16510-10,unsupported,12243,llama-2-13b-chat,Evident Baseless Info
+RT-17397-00,supported,12391,llama-2-7b-chat,
+RT-14381-11,supported,15317,llama-2-70b-chat,
+RT-13379-17,supported,15149,llama-2-70b-chat,
+RT-14380-03,supported,15317,llama-2-13b-chat,
+RT-17283-01,unsupported,12372,llama-2-7b-chat,Evident Baseless Info
+RT-13718-10,supported,15206,mistral-7B-instruct,
+RT-12044-20,unsupported,14323,mistral-7B-instruct,Evident Baseless Info
+RT-14200-05,supported,15286,llama-2-13b-chat,
+RT-15195-05,supported,15453,llama-2-7b-chat,
+RT-12765-06,unsupported,14445,llama-2-7b-chat,Evident Conflict
+RT-12704-06,supported,14435,mistral-7B-instruct,
+RT-17104-11,unsupported,12342,llama-2-13b-chat,Evident Baseless Info
+RT-16419-14,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-16906-00,supported,12309,llama-2-13b-chat,
+RT-12233-02,unsupported,14355,llama-2-70b-chat,Evident Conflict
+RT-12842-31,unsupported,14458,mistral-7B-instruct,Evident Baseless Info
+RT-12221-10,supported,14353,llama-2-70b-chat,
+RT-12471-05,supported,14396,llama-2-7b-chat,
+RT-12602-02,unsupported,14418,mistral-7B-instruct,Evident Conflict
+RT-16420-12,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-13137-02,supported,15108,llama-2-7b-chat,
+RT-16510-08,supported,12243,llama-2-13b-chat,
+RT-12345-13,supported,14375,llama-2-7b-chat,
+RT-14859-00,supported,15397,llama-2-7b-chat,
+RT-14860-07,unsupported,15397,llama-2-13b-chat,Evident Baseless Info
+RT-15177-07,supported,15450,llama-2-7b-chat,
+RT-16421-20,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-12472-16,supported,14396,llama-2-13b-chat,
+RT-13163-00,supported,15112,llama-2-70b-chat,
+RT-16511-11,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-13162-08,supported,15112,llama-2-13b-chat,
+RT-16421-24,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-16421-08,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-12694-03,unsupported,14433,llama-2-13b-chat,Evident Baseless Info
+RT-16419-07,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-16851-05,unsupported,12300,llama-2-7b-chat,Evident Baseless Info
+RT-16155-02,unsupported,12183,llama-2-7b-chat,Evident Baseless Info
+RT-14505-00,supported,15338,llama-2-7b-chat,
+RT-13532-00,unsupported,15175,mistral-7B-instruct,Evident Conflict
+RT-12440-07,supported,14391,mistral-7B-instruct,
+RT-13155-05,supported,15111,llama-2-7b-chat,
+RT-12693-07,unsupported,14433,llama-2-7b-chat,Evident Baseless Info
+RT-15466-03,unsupported,15498,llama-2-13b-chat,Evident Baseless Info
+RT-12261-09,unsupported,14360,llama-2-7b-chat,Evident Baseless Info
+RT-15791-01,supported,15552,llama-2-70b-chat,
+RT-12459-02,unsupported,14394,llama-2-7b-chat,Evident Baseless Info
+RT-16511-08,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-15755-04,unsupported,15546,llama-2-70b-chat,Evident Baseless Info
+RT-13262-04,supported,15130,mistral-7B-instruct,
+RT-13365-02,supported,15147,llama-2-7b-chat,
+RT-15106-13,unsupported,15438,llama-2-13b-chat,Evident Baseless Info
+RT-12262-11,supported,14360,llama-2-13b-chat,
+RT-17103-06,supported,12342,llama-2-7b-chat,
+RT-16419-09,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-15131-04,supported,15442,llama-2-70b-chat,
+RT-15008-03,unsupported,15422,mistral-7B-instruct,Evident Baseless Info
+RT-17255-05,unsupported,12367,llama-2-70b-chat,Evident Baseless Info
+RT-12916-00,supported,14470,llama-2-13b-chat,
+RT-12460-09,unsupported,14394,llama-2-13b-chat,Evident Baseless Info
+RT-12221-11,supported,14353,llama-2-70b-chat,
+RT-13265-02,unsupported,15130,llama-2-70b-chat,Evident Baseless Info
+RT-16420-14,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-12460-08,unsupported,14394,llama-2-13b-chat,Evident Baseless Info
+RT-16418-06,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-17566-01,supported,12422,llama-2-13b-chat,
+RT-15712-05,supported,15539,llama-2-13b-chat,
+RT-15273-10,unsupported,15466,llama-2-7b-chat,Evident Baseless Info
+RT-12555-02,supported,14410,llama-2-7b-chat,
+RT-13132-09,supported,15107,llama-2-13b-chat,
+RT-12346-04,supported,14375,llama-2-13b-chat,
+RT-14846-15,supported,15395,mistral-7B-instruct,
+RT-16511-04,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-15776-00,supported,15550,mistral-7B-instruct,
+RT-15627-10,supported,15525,llama-2-7b-chat,
+RT-15485-05,unsupported,15501,llama-2-70b-chat,Evident Baseless Info
+RT-14846-17,unsupported,15395,mistral-7B-instruct,Evident Baseless Info
+RT-17255-07,supported,12367,llama-2-70b-chat,
+RT-12347-13,supported,14375,llama-2-70b-chat,
+RT-16419-04,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-16361-00,supported,12218,llama-2-70b-chat,
+RT-13468-08,supported,15164,llama-2-13b-chat,
+RT-12436-13,supported,14390,llama-2-13b-chat,
+RT-15791-04,supported,15552,llama-2-70b-chat,
+RT-12519-08,supported,14404,llama-2-7b-chat,
+RT-16511-07,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-14291-09,supported,15301,llama-2-70b-chat,
+RT-14397-05,supported,15320,llama-2-7b-chat,
+RT-12345-18,unsupported,14375,llama-2-7b-chat,Evident Baseless Info
+RT-13108-22,supported,15103,llama-2-13b-chat,
+RT-13376-04,unsupported,15149,mistral-7B-instruct,Evident Baseless Info
+RT-17234-01,supported,12364,mistral-7B-instruct,
+RT-14469-04,unsupported,15332,llama-2-7b-chat,Evident Baseless Info
+RT-16634-15,supported,12264,mistral-7B-instruct,
+RT-12231-10,supported,14355,llama-2-7b-chat,
+RT-12344-10,supported,14375,mistral-7B-instruct,
+RT-15719-03,supported,15540,llama-2-70b-chat,
+RT-12045-06,supported,14323,llama-2-7b-chat,
+RT-15755-00,supported,15546,llama-2-70b-chat,
+RT-13132-12,supported,15107,llama-2-13b-chat,
+RT-14135-04,unsupported,15275,llama-2-70b-chat,Evident Baseless Info
+RT-12044-14,unsupported,14323,mistral-7B-instruct,Evident Baseless Info
+RT-15346-07,supported,15478,llama-2-13b-chat,
+RT-14818-00,supported,15390,llama-2-13b-chat,
+RT-14097-03,unsupported,15269,llama-2-7b-chat,Evident Baseless Info
+RT-12261-01,unsupported,14360,llama-2-7b-chat,Evident Baseless Info
+RT-16881-23,supported,12305,llama-2-7b-chat,
+RT-14817-03,supported,15390,llama-2-7b-chat,
+RT-16509-09,unsupported,12243,llama-2-7b-chat,Evident Baseless Info
+RT-14199-07,supported,15286,llama-2-7b-chat,
+RT-15195-08,unsupported,15453,llama-2-7b-chat,Evident Baseless Info
+RT-14764-02,unsupported,15381,llama-2-13b-chat,Evident Baseless Info
+RT-15971-01,unsupported,15583,llama-2-70b-chat,Subtle Baseless Info
+RT-12184-11,supported,14347,llama-2-13b-chat,
+RT-16421-10,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-13312-00,supported,15138,llama-2-13b-chat,
+RT-16420-02,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-13154-00,supported,15111,mistral-7B-instruct,
+RT-13156-08,unsupported,15111,llama-2-13b-chat,Evident Baseless Info
+RT-13157-01,unsupported,15111,llama-2-70b-chat,Evident Baseless Info
+RT-16359-03,unsupported,12218,llama-2-7b-chat,Evident Baseless Info
+RT-14284-00,unsupported,15300,llama-2-13b-chat,Evident Conflict
+RT-15008-01,unsupported,15422,mistral-7B-instruct,Evident Conflict
+RT-14715-32,unsupported,15373,llama-2-7b-chat,Evident Baseless Info
+RT-12261-12,supported,14360,llama-2-7b-chat,
+RT-16773-08,supported,12287,llama-2-7b-chat,
+RT-14289-12,supported,15301,llama-2-7b-chat,
+RT-15728-06,supported,15542,mistral-7B-instruct,
+RT-12017-01,supported,14318,llama-2-70b-chat,
+RT-17252-00,supported,12367,mistral-7B-instruct,
+RT-12459-04,unsupported,14394,llama-2-7b-chat,Evident Baseless Info
+RT-16511-13,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-15460-01,supported,15497,llama-2-13b-chat,
+RT-16421-28,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-16511-17,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-13105-16,unsupported,15103,gpt-3.5-turbo-0613,Evident Baseless Info
+RT-14135-01,supported,15275,llama-2-70b-chat,
+RT-12903-22,supported,14468,llama-2-7b-chat,
+RT-13155-07,unsupported,15111,llama-2-7b-chat,Evident Baseless Info
+RT-15557-15,unsupported,15513,llama-2-70b-chat,Evident Baseless Info
+RT-14806-03,unsupported,15388,llama-2-13b-chat,Evident Baseless Info
+RT-12185-11,supported,14347,llama-2-70b-chat,
+RT-16852-03,unsupported,12300,llama-2-13b-chat,Evident Baseless Info
+RT-14135-08,supported,15275,llama-2-70b-chat,
+RT-12231-00,supported,14355,llama-2-7b-chat,
+RT-13719-09,supported,15206,llama-2-7b-chat,
+RT-15195-07,unsupported,15453,llama-2-7b-chat,Evident Baseless Info
+RT-16421-00,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-16563-00,supported,12252,llama-2-7b-chat,
+RT-15651-01,supported,15529,llama-2-7b-chat,
+RT-15481-01,supported,15501,gpt-3.5-turbo-0613,
+RT-16418-00,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-14323-03,unsupported,15308,gpt-3.5-turbo-0613,Evident Conflict
+RT-14751-00,supported,15379,llama-2-7b-chat,
+RT-13210-03,unsupported,15120,llama-2-13b-chat,Evident Conflict
+RT-16634-16,supported,12264,mistral-7B-instruct,
+RT-14846-00,supported,15395,mistral-7B-instruct,
+RT-12219-17,unsupported,14353,llama-2-7b-chat,Evident Conflict
+RT-14134-06,unsupported,15275,llama-2-13b-chat,Evident Baseless Info
+RT-16851-07,unsupported,12300,llama-2-7b-chat,Evident Baseless Info
+RT-12471-06,unsupported,14396,llama-2-7b-chat,Evident Conflict
+RT-15127-05,supported,15442,gpt-3.5-turbo-0613,
+RT-14859-05,unsupported,15397,llama-2-7b-chat,Evident Conflict
+RT-14846-16,unsupported,15395,mistral-7B-instruct,Evident Baseless Info
+RT-14471-03,supported,15332,llama-2-70b-chat,
+RT-16468-06,supported,12236,llama-2-13b-chat,
+RT-12260-14,unsupported,14360,mistral-7B-instruct,Evident Baseless Info
+RT-13563-15,supported,15180,llama-2-7b-chat,
+RT-14859-03,unsupported,15397,llama-2-7b-chat,Evident Baseless Info
+RT-16420-10,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-12045-11,unsupported,14323,llama-2-7b-chat,Evident Baseless Info
+RT-12695-00,supported,14433,llama-2-70b-chat,
+RT-14806-04,unsupported,15388,llama-2-13b-chat,Evident Baseless Info
+RT-14744-01,supported,15378,mistral-7B-instruct,
+RT-13233-05,supported,15124,llama-2-7b-chat,
+RT-16635-02,supported,12264,llama-2-7b-chat,
+RT-16421-26,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-14290-15,supported,15301,llama-2-13b-chat,
+RT-15728-04,supported,15542,mistral-7B-instruct,
+RT-13469-03,unsupported,15164,llama-2-70b-chat,Evident Baseless Info
+RT-16511-18,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-16419-10,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-13917-05,supported,15239,llama-2-7b-chat,
+RT-15777-19,unsupported,15550,llama-2-7b-chat,Evident Baseless Info
+RT-12335-04,supported,14373,llama-2-70b-chat,
+RT-15934-03,supported,15577,llama-2-13b-chat,
+RT-17116-01,supported,12344,llama-2-13b-chat,
+RT-13563-14,supported,15180,llama-2-7b-chat,
+RT-16895-01,unsupported,12307,llama-2-70b-chat,Evident Baseless Info
+RT-17519-06,supported,12414,llama-2-70b-chat,
+RT-16635-13,supported,12264,llama-2-7b-chat,
+RT-14764-06,unsupported,15381,llama-2-13b-chat,Evident Baseless Info
+RT-14819-00,supported,15390,llama-2-70b-chat,
+RT-15105-02,supported,15438,llama-2-7b-chat,
+RT-12045-17,unsupported,14323,llama-2-7b-chat,Evident Baseless Info
+RT-14704-05,supported,15371,llama-2-13b-chat,
+RT-12555-05,supported,14410,llama-2-7b-chat,
+RT-12045-13,supported,14323,llama-2-7b-chat,
+RT-12244-05,supported,14357,llama-2-13b-chat,
+RT-14703-04,supported,15371,llama-2-7b-chat,
+RT-14763-03,unsupported,15381,llama-2-7b-chat,Evident Baseless Info
+RT-12917-01,unsupported,14470,llama-2-70b-chat,Evident Conflict
+RT-15555-14,unsupported,15513,llama-2-7b-chat,Evident Baseless Info
+RT-12902-04,unsupported,14468,mistral-7B-instruct,Evident Baseless Info
+RT-16418-02,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-16419-00,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-13209-02,supported,15120,llama-2-7b-chat,
+RT-15718-04,supported,15540,llama-2-13b-chat,
+RT-13137-10,unsupported,15108,llama-2-7b-chat,Evident Baseless Info
+RT-13040-08,supported,15092,mistral-7B-instruct,
+RT-15345-12,unsupported,15478,llama-2-7b-chat,Evident Baseless Info
+RT-15788-01,supported,15552,mistral-7B-instruct,
+RT-15904-00,supported,15572,llama-2-13b-chat,
+RT-14133-07,unsupported,15275,llama-2-7b-chat,Evident Baseless Info
+RT-15104-08,unsupported,15438,mistral-7B-instruct,Evident Baseless Info
+RT-13341-07,supported,15143,llama-2-7b-chat,
+RT-14212-02,supported,15288,llama-2-13b-chat,
+RT-12460-05,unsupported,14394,llama-2-13b-chat,Evident Baseless Info
+RT-12298-04,supported,14366,llama-2-13b-chat,
+RT-16420-13,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-15777-13,unsupported,15550,llama-2-7b-chat,Evident Baseless Info
+RT-15555-10,supported,15513,llama-2-7b-chat,
+RT-13163-16,unsupported,15112,llama-2-70b-chat,Evident Baseless Info
+RT-16565-01,supported,12252,llama-2-70b-chat,
+RT-13108-03,supported,15103,llama-2-13b-chat,
+RT-13939-01,supported,15243,gpt-3.5-turbo-0613,
+RT-16468-02,supported,12236,llama-2-13b-chat,
+RT-13233-04,supported,15124,llama-2-7b-chat,
+RT-16418-19,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-15651-03,unsupported,15529,llama-2-7b-chat,Subtle Baseless Info
+RT-13161-19,unsupported,15112,llama-2-7b-chat,Evident Baseless Info
+RT-13105-12,unsupported,15103,gpt-3.5-turbo-0613,Evident Baseless Info
+RT-15728-02,unsupported,15542,mistral-7B-instruct,Evident Baseless Info
+RT-17517-18,supported,12414,llama-2-7b-chat,
+RT-13310-04,supported,15138,mistral-7B-instruct,
+RT-14751-01,supported,15379,llama-2-7b-chat,
+RT-14752-03,supported,15379,llama-2-13b-chat,
+RT-16155-03,unsupported,12183,llama-2-7b-chat,Evident Baseless Info
+RT-17235-04,supported,12364,llama-2-7b-chat,
+RT-14055-20,supported,15262,llama-2-7b-chat,
+RT-12620-02,supported,14421,mistral-7B-instruct,
+RT-14691-14,supported,15369,llama-2-7b-chat,
+RT-14291-10,supported,15301,llama-2-70b-chat,
+RT-14751-09,supported,15379,llama-2-7b-chat,
+RT-15485-04,unsupported,15501,llama-2-70b-chat,Evident Baseless Info
+RT-17397-02,supported,12391,llama-2-7b-chat,
+RT-12261-31,unsupported,14360,llama-2-7b-chat,Evident Baseless Info
+RT-14690-19,unsupported,15369,mistral-7B-instruct,Evident Baseless Info
+RT-16509-11,unsupported,12243,llama-2-7b-chat,Evident Baseless Info
+RT-14692-14,unsupported,15369,llama-2-13b-chat,Evident Baseless Info
+RT-13155-09,unsupported,15111,llama-2-7b-chat,Evident Baseless Info
+RT-15202-04,supported,15454,llama-2-13b-chat,
+RT-15009-02,supported,15422,llama-2-7b-chat,
+RT-15789-03,supported,15552,llama-2-7b-chat,
+RT-16635-04,supported,12264,llama-2-7b-chat,
+RT-12441-14,supported,14391,llama-2-7b-chat,
+RT-13295-01,supported,15135,llama-2-70b-chat,
+RT-13107-21,supported,15103,llama-2-7b-chat,
+RT-12044-18,unsupported,14323,mistral-7B-instruct,Evident Baseless Info
+RT-13161-14,unsupported,15112,llama-2-7b-chat,Evident Baseless Info
+RT-15688-04,unsupported,15535,llama-2-13b-chat,Evident Baseless Info
+RT-16511-10,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-15777-15,unsupported,15550,llama-2-7b-chat,Evident Baseless Info
+RT-15677-09,supported,15533,llama-2-70b-chat,
+RT-17571-00,supported,12423,llama-2-7b-chat,
+RT-15555-12,unsupported,15513,llama-2-7b-chat,Evident Baseless Info
+RT-15735-04,unsupported,15543,llama-2-7b-chat,Subtle Baseless Info
+RT-13133-09,supported,15107,llama-2-70b-chat,
+RT-15904-06,supported,15572,llama-2-13b-chat,
+RT-12345-17,unsupported,14375,llama-2-7b-chat,Evident Baseless Info
+RT-17199-00,unsupported,12358,llama-2-7b-chat,Evident Baseless Info
+RT-16419-13,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-15777-21,unsupported,15550,llama-2-7b-chat,Evident Baseless Info
+RT-13209-04,supported,15120,llama-2-7b-chat,
+RT-13535-01,supported,15175,llama-2-70b-chat,
+RT-13233-11,supported,15124,llama-2-7b-chat,
+RT-14134-07,unsupported,15275,llama-2-13b-chat,Evident Baseless Info
+RT-12460-07,unsupported,14394,llama-2-13b-chat,Evident Baseless Info
+RT-13720-13,supported,15206,llama-2-13b-chat,
+RT-12695-07,unsupported,14433,llama-2-70b-chat,Evident Baseless Info
+RT-12471-08,supported,14396,llama-2-7b-chat,
+RT-12447-06,supported,14392,llama-2-7b-chat,
+RT-15010-01,unsupported,15422,llama-2-13b-chat,Evident Conflict
+RT-14717-08,unsupported,15373,llama-2-70b-chat,Evident Baseless Info
+RT-14764-05,unsupported,15381,llama-2-13b-chat,Evident Baseless Info
+RT-12137-05,supported,14339,llama-2-70b-chat,
+RT-15201-06,unsupported,15454,llama-2-7b-chat,Evident Baseless Info|Evident Conflict
+RT-12473-22,supported,14396,llama-2-70b-chat,
+RT-13156-04,unsupported,15111,llama-2-13b-chat,Evident Baseless Info
+RT-15345-11,unsupported,15478,llama-2-7b-chat,Evident Baseless Info
+RT-15556-21,unsupported,15513,llama-2-13b-chat,Evident Baseless Info
+RT-14396-01,unsupported,15320,mistral-7B-instruct,Evident Baseless Info
+RT-16853-03,unsupported,12300,llama-2-70b-chat,Evident Baseless Info
+RT-12260-08,unsupported,14360,mistral-7B-instruct,Evident Baseless Info
+RT-15011-00,unsupported,15422,llama-2-70b-chat,Evident Conflict
+RT-16850-02,supported,12300,mistral-7B-instruct,
+RT-12903-31,unsupported,14468,llama-2-7b-chat,Evident Baseless Info
+RT-17104-10,unsupported,12342,llama-2-13b-chat,Evident Baseless Info
+RT-14397-02,supported,15320,llama-2-7b-chat,
+RT-12135-09,supported,14339,llama-2-7b-chat,
+RT-17235-23,supported,12364,llama-2-7b-chat,
+RT-14008-09,supported,15254,llama-2-13b-chat,
+RT-12435-04,unsupported,14390,llama-2-7b-chat,Evident Conflict
+RT-12297-07,unsupported,14366,llama-2-7b-chat,Evident Conflict
+RT-14752-16,supported,15379,llama-2-13b-chat,
+RT-13430-02,supported,15158,mistral-7B-instruct,
+RT-13161-20,unsupported,15112,llama-2-7b-chat,Evident Conflict
+RT-12435-11,supported,14390,llama-2-7b-chat,
+RT-12472-23,supported,14396,llama-2-13b-chat,
+RT-16420-07,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-13232-07,supported,15124,mistral-7B-instruct,
+RT-13106-00,supported,15103,mistral-7B-instruct,
+RT-15719-04,supported,15540,llama-2-70b-chat,
+RT-16418-12,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-14009-02,supported,15254,llama-2-70b-chat,
+RT-12461-05,unsupported,14394,llama-2-70b-chat,Evident Baseless Info
+RT-14805-03,supported,15388,llama-2-7b-chat,
+RT-13262-03,unsupported,15130,mistral-7B-instruct,Evident Baseless Info
+RT-12903-27,unsupported,14468,llama-2-7b-chat,Evident Baseless Info
+RT-12434-00,supported,14390,mistral-7B-instruct,
+RT-17282-03,supported,12372,mistral-7B-instruct,
+RT-16419-06,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-13137-12,unsupported,15108,llama-2-7b-chat,Evident Baseless Info
+RT-12135-13,supported,14339,llama-2-7b-chat,
+RT-14054-02,supported,15262,mistral-7B-instruct,
+RT-12045-15,unsupported,14323,llama-2-7b-chat,Evident Baseless Info
+RT-13070-01,supported,15097,mistral-7B-instruct,
+RT-14381-13,unsupported,15317,llama-2-70b-chat,Evident Baseless Info
+RT-16418-16,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-13431-06,supported,15158,llama-2-7b-chat,
+RT-16119-02,supported,12177,llama-2-7b-chat,
+RT-15791-02,supported,15552,llama-2-70b-chat,
+RT-13105-10,unsupported,15103,gpt-3.5-turbo-0613,Evident Baseless Info
+RT-12905-02,supported,14468,llama-2-70b-chat,
+RT-12261-07,unsupported,14360,llama-2-7b-chat,Evident Baseless Info
+RT-12297-08,unsupported,14366,llama-2-7b-chat,Evident Conflict
+RT-14131-00,unsupported,15275,gpt-3.5-turbo-0613,Evident Baseless Info
+RT-12442-03,supported,14391,llama-2-13b-chat,
+RT-15465-04,unsupported,15498,llama-2-7b-chat,Evident Baseless Info
+RT-15777-25,unsupported,15550,llama-2-7b-chat,Evident Baseless Info
+RT-15675-08,supported,15533,llama-2-7b-chat,
+RT-12471-00,supported,14396,llama-2-7b-chat,
+RT-14283-07,supported,15300,llama-2-7b-chat,
+RT-16419-02,unsupported,12228,llama-2-7b-chat,Evident Baseless Info
+RT-16883-12,supported,12305,llama-2-70b-chat,
+RT-11907-01,supported,14300,llama-2-7b-chat,
+RT-12917-00,supported,14470,llama-2-70b-chat,
+RT-13106-06,supported,15103,mistral-7B-instruct,
+RT-16421-12,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-15717-05,supported,15540,llama-2-7b-chat,
+RT-12044-16,unsupported,14323,mistral-7B-instruct,Evident Baseless Info
+RT-14283-05,unsupported,15300,llama-2-7b-chat,Evident Baseless Info
+RT-15178-02,unsupported,15450,llama-2-13b-chat,Evident Conflict
+RT-14692-11,unsupported,15369,llama-2-13b-chat,Evident Baseless Info
+RT-13293-02,unsupported,15135,llama-2-7b-chat,Subtle Baseless Info
+RT-16360-01,unsupported,12218,llama-2-13b-chat,Evident Baseless Info
+RT-13565-04,supported,15180,llama-2-70b-chat,
+RT-14847-07,supported,15395,llama-2-7b-chat,
+RT-16418-15,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-16511-14,unsupported,12243,llama-2-70b-chat,Evident Baseless Info
+RT-12449-02,unsupported,14392,llama-2-70b-chat,Evident Baseless Info
+RT-14134-01,supported,15275,llama-2-13b-chat,
+RT-13156-09,unsupported,15111,llama-2-13b-chat,Evident Baseless Info
+RT-13154-03,supported,15111,mistral-7B-instruct,
+RT-14764-04,unsupported,15381,llama-2-13b-chat,Evident Baseless Info
+RT-13366-04,supported,15147,llama-2-13b-chat,
+RT-12262-22,unsupported,14360,llama-2-13b-chat,Evident Baseless Info
+RT-16359-02,unsupported,12218,llama-2-7b-chat,Evident Baseless Info
+RT-15628-00,supported,15525,llama-2-13b-chat,
+RT-14378-15,unsupported,15317,mistral-7B-instruct,Evident Baseless Info
+RT-16421-04,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-16775-03,unsupported,12287,llama-2-70b-chat,Evident Baseless Info
+RT-12262-20,unsupported,14360,llama-2-13b-chat,Evident Baseless Info
+RT-14199-05,supported,15286,llama-2-7b-chat,
+RT-14356-07,supported,15313,llama-2-13b-chat,
+RT-12706-12,supported,14435,llama-2-13b-chat,
+RT-12440-11,supported,14391,mistral-7B-instruct,
+RT-15687-08,unsupported,15535,llama-2-7b-chat,Evident Baseless Info
+RT-12764-00,supported,14445,mistral-7B-instruct,
+RT-15557-03,supported,15513,llama-2-70b-chat,
+RT-12104-10,supported,14334,mistral-7B-instruct,
+RT-15650-00,supported,15529,mistral-7B-instruct,
+RT-16880-04,supported,12305,mistral-7B-instruct,
+RT-12519-17,supported,14404,llama-2-7b-chat,
+RT-12458-02,unsupported,14394,mistral-7B-instruct,Evident Baseless Info
+RT-12044-12,unsupported,14323,mistral-7B-instruct,Evident Baseless Info
+RT-12185-20,supported,14347,llama-2-70b-chat,
+RT-17061-03,supported,12335,llama-2-7b-chat,
+RT-16060-02,unsupported,12167,llama-2-13b-chat,Evident Baseless Info
+RT-16418-03,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-13105-08,unsupported,15103,gpt-3.5-turbo-0613,Evident Baseless Info
+RT-13208-02,supported,15120,mistral-7B-instruct,
+RT-17199-04,unsupported,12358,llama-2-7b-chat,Evident Baseless Info
+RT-12260-12,unsupported,14360,mistral-7B-instruct,Evident Baseless Info
+RT-12473-00,supported,14396,llama-2-70b-chat,
+RT-15716-02,unsupported,15540,mistral-7B-instruct,Evident Conflict
+RT-13469-00,supported,15164,llama-2-70b-chat,
+RT-13917-04,supported,15239,llama-2-7b-chat,
+RT-12446-00,supported,14392,mistral-7B-instruct,
+RT-14753-11,supported,15379,llama-2-70b-chat,
+RT-15556-22,unsupported,15513,llama-2-13b-chat,Evident Baseless Info
+RT-13156-02,unsupported,15111,llama-2-13b-chat,Evident Baseless Info
+RT-15345-10,supported,15478,llama-2-7b-chat,
+RT-12692-03,unsupported,14433,mistral-7B-instruct,Evident Conflict
+RT-12470-10,supported,14396,mistral-7B-instruct,
+RT-16467-04,unsupported,12236,llama-2-7b-chat,Evident Baseless Info
+RT-16418-08,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-16121-01,unsupported,12177,llama-2-70b-chat,Evident Baseless Info
+RT-13137-13,unsupported,15108,llama-2-7b-chat,Evident Baseless Info
+RT-14327-01,supported,15308,llama-2-70b-chat,
+RT-14283-03,unsupported,15300,llama-2-7b-chat,Evident Baseless Info
+RT-15275-00,supported,15466,llama-2-70b-chat,
+RT-14133-08,unsupported,15275,llama-2-7b-chat,Evident Baseless Info
+RT-16418-18,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-16883-02,unsupported,12305,llama-2-70b-chat,Evident Baseless Info
+RT-16056-02,unsupported,12167,gpt-4-0613,Evident Baseless Info
+RT-14717-07,unsupported,15373,llama-2-70b-chat,Evident Baseless Info
+RT-16469-02,unsupported,12236,llama-2-70b-chat,Evident Baseless Info
+RT-13137-11,unsupported,15108,llama-2-7b-chat,Evident Baseless Info
+RT-14776-03,supported,15383,llama-2-13b-chat,
+RT-12449-01,unsupported,14392,llama-2-70b-chat,Evident Baseless Info
+RT-13376-12,supported,15149,mistral-7B-instruct,
+RT-14806-01,supported,15388,llama-2-13b-chat,
+RT-16148-04,supported,12182,mistral-7B-instruct,
+RT-16418-13,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-16420-04,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-12706-02,supported,14435,llama-2-13b-chat,
+RT-12704-05,supported,14435,mistral-7B-instruct,
+RT-15459-00,supported,15497,llama-2-7b-chat,
+RT-12460-04,unsupported,14394,llama-2-13b-chat,Evident Baseless Info
+RT-15712-04,unsupported,15539,llama-2-13b-chat,Evident Conflict
+RT-14692-12,unsupported,15369,llama-2-13b-chat,Evident Baseless Info
+RT-16418-11,unsupported,12228,mistral-7B-instruct,Evident Baseless Info
+RT-17235-18,supported,12364,llama-2-7b-chat,
+RT-13366-08,unsupported,15147,llama-2-13b-chat,Evident Conflict
+RT-13442-01,unsupported,15160,mistral-7B-instruct,Evident Conflict
+RT-15687-10,supported,15535,llama-2-7b-chat,
+RT-13376-14,unsupported,15149,mistral-7B-instruct,Evident Baseless Info
+RT-12219-07,supported,14353,llama-2-7b-chat,
+RT-15676-00,supported,15533,llama-2-13b-chat,
+RT-13137-17,unsupported,15108,llama-2-7b-chat,Evident Baseless Info
+RT-12695-09,unsupported,14433,llama-2-70b-chat,Evident Baseless Info
+RT-16421-16,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-14692-07,supported,15369,llama-2-13b-chat,
+RT-15465-12,supported,15498,llama-2-7b-chat,
+RT-17055-01,supported,12334,llama-2-7b-chat,
+RT-13263-03,unsupported,15130,llama-2-7b-chat,Evident Baseless Info
+RT-16893-02,supported,12307,llama-2-7b-chat,
+RT-14365-01,supported,15315,gpt-3.5-turbo-0613,
+RT-13137-00,supported,15108,llama-2-7b-chat,
+RT-14378-14,unsupported,15317,mistral-7B-instruct,Evident Baseless Info
+RT-12903-05,supported,14468,llama-2-7b-chat,
+RT-16509-08,unsupported,12243,llama-2-7b-chat,Evident Baseless Info
+RT-13129-01,supported,15107,gpt-3.5-turbo-0613,
+RT-13430-08,supported,15158,mistral-7B-instruct,
+RT-12460-03,unsupported,14394,llama-2-13b-chat,Evident Baseless Info
+RT-12903-01,supported,14468,llama-2-7b-chat,
+RT-16421-06,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-16905-10,supported,12309,llama-2-7b-chat,
+RT-16635-08,supported,12264,llama-2-7b-chat,
+RT-14702-01,unsupported,15371,mistral-7B-instruct,Evident Baseless Info
+RT-16420-00,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-13211-01,supported,15120,llama-2-70b-chat,
+RT-13235-03,supported,15124,llama-2-70b-chat,
+RT-14765-00,supported,15381,llama-2-70b-chat,
+RT-16421-19,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-13343-02,supported,15143,llama-2-70b-chat,
+RT-13043-13,supported,15092,llama-2-70b-chat,
+RT-16895-05,unsupported,12307,llama-2-70b-chat,Evident Baseless Info
+RT-15465-13,unsupported,15498,llama-2-7b-chat,Evident Baseless Info
+RT-17102-04,unsupported,12342,mistral-7B-instruct,Evident Conflict
+RT-12461-06,unsupported,14394,llama-2-70b-chat,Evident Baseless Info
+RT-13367-04,supported,15147,llama-2-70b-chat,
+RT-12441-05,supported,14391,llama-2-7b-chat,
+RT-14702-02,unsupported,15371,mistral-7B-instruct,Evident Baseless Info
+RT-12765-02,supported,14445,llama-2-7b-chat,
+RT-16421-02,unsupported,12228,llama-2-70b-chat,Evident Baseless Info
+RT-12261-29,unsupported,14360,llama-2-7b-chat,Evident Baseless Info
+RT-17234-02,supported,12364,mistral-7B-instruct,
+RT-12471-02,unsupported,14396,llama-2-7b-chat,Evident Conflict
+RT-13940-00,supported,15243,mistral-7B-instruct,
+RT-12346-00,supported,14375,llama-2-13b-chat,
+RT-12135-04,supported,14339,llama-2-7b-chat,
+RT-14133-02,unsupported,15275,llama-2-7b-chat,Evident Baseless Info
+RT-15729-07,supported,15542,llama-2-7b-chat,
+RT-14763-02,unsupported,15381,llama-2-7b-chat,Evident Baseless Info
+RT-12902-05,unsupported,14468,mistral-7B-instruct,Evident Baseless Info
+RT-12244-00,supported,14357,llama-2-13b-chat,
+RT-12261-33,unsupported,14360,llama-2-7b-chat,Evident Baseless Info
+RT-15902-05,supported,15572,mistral-7B-instruct,
+RT-13235-12,supported,15124,llama-2-70b-chat,
+RT-12903-29,unsupported,14468,llama-2-7b-chat,Evident Baseless Info
+RT-14860-08,unsupported,15397,llama-2-13b-chat,Evident Baseless Info
+RT-12903-25,unsupported,14468,llama-2-7b-chat,Evident Baseless Info
+RT-16881-04,unsupported,12305,llama-2-7b-chat,Evident Baseless Info
+RT-12623-01,supported,14421,llama-2-70b-chat,
+RT-12449-03,unsupported,14392,llama-2-70b-chat,Evident Baseless Info
+RT-14848-02,supported,15395,llama-2-13b-chat,
+RT-14693-07,supported,15369,llama-2-70b-chat,
+RT-12913-00,supported,14470,gpt-3.5-turbo-0613,
+RT-14199-00,supported,15286,llama-2-7b-chat,
+RT-17105-12,unsupported,12342,llama-2-70b-chat,Evident Baseless Info
+RT-16420-05,unsupported,12228,llama-2-13b-chat,Evident Baseless Info
+RT-12460-02,unsupported,14394,llama-2-13b-chat,Evident Baseless Info
