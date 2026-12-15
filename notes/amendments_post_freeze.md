@@ -46,3 +46,11 @@ This file records analyses added after the primary analysis and after the protoc
 ## Open integrity items (not changed)
 - `data/models/MODEL_SHA256_scale.txt` lists 8 of the 18 downloaded model files; rerun `sha256sum` on the server over all 18 files to complete it.
 - Freeze-hash mismatches in `data/FREEZE.json`, explained (checked 2026-12-15; neither file was edited): `data/corpus/selected.csv` reproduces the frozen hash when its CRLF line endings are read as LF; `writing/4_notes/protocol_amendments.md` reproduces it when Amendment 6 (appended 2026-11-27) is removed, keeping one trailing newline. The other 16 files match byte for byte.
+
+## 6. Agreement across conditions and clustered statistics (post hoc, no new model runs)
+
+Date: 2026-12-15. Scripts: `code/analysis_consistency.py` and `code/analysis_clustered.py`; outputs `data/results_consistency.json` and `data/results_clustered.json`. Both use only stored verdicts.
+
+- Agreement analysis (Set B, sampled arm): per claim the modal verdict of nine conditions, errors by agreement level, AUROC for predicting a modal-verdict error from disagreement, unanimously approved unsupported claims, risk-coverage points, and the share of reference-condition misses that were missed in all nine conditions. 97% to 98% of claims were unanimous, so intermediate agreement levels are sparse.
+- Clustered statistics: question-level bootstrap intervals for persistent false acceptance on RAGTruth (replacing Wilson intervals, which treat sentences as independent) and question-level sign-flip tests for the paired Set B comparisons. No conclusion changed.
+- Text edits without new data: wording of disagreement rates now states the arm (sampled at most 1.6%; greedy up to 1.9%); the greedy-identical check is stated for prompt P1 only; Table 3 and 8 captions refer to Supplementary Table S4 for McNemar values; two recent audits of LLM judge reliability were added to the related work.

@@ -1,0 +1,233 @@
+{
+ "n_claims": 200,
+ "n_unsupported": 102,
+ "bootstrap": {
+  "B": 2000,
+  "seed": 17,
+  "unit": "source question within source strata"
+ },
+ "judges": {
+  "llama3_8b": {
+   "levels_present": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "by_agreement": [
+    {
+     "agree_of_9": 5,
+     "n_claims": 1,
+     "n_unsupported": 1,
+     "modal_errors": 1,
+     "accuracy": 0.0,
+     "modal_false_acceptances": 1,
+     "false_acceptance_rate": 1.0
+    },
+    {
+     "agree_of_9": 6,
+     "n_claims": 1,
+     "n_unsupported": 1,
+     "modal_errors": 1,
+     "accuracy": 0.0,
+     "modal_false_acceptances": 1,
+     "false_acceptance_rate": 1.0
+    },
+    {
+     "agree_of_9": 7,
+     "n_claims": 3,
+     "n_unsupported": 2,
+     "modal_errors": 3,
+     "accuracy": 0.0,
+     "modal_false_acceptances": 2,
+     "false_acceptance_rate": 1.0
+    },
+    {
+     "agree_of_9": 8,
+     "n_claims": 1,
+     "n_unsupported": 1,
+     "modal_errors": 0,
+     "accuracy": 1.0,
+     "modal_false_acceptances": 0,
+     "false_acceptance_rate": 0.0
+    },
+    {
+     "agree_of_9": 9,
+     "n_claims": 194,
+     "n_unsupported": 97,
+     "modal_errors": 38,
+     "accuracy": 0.804,
+     "modal_false_acceptances": 38,
+     "false_acceptance_rate": 0.392
+    }
+   ],
+   "overall_modal_error_rate": 0.215,
+   "auroc_error_from_disagreement": {
+    "estimate": 0.555,
+    "boot95": [
+     0.511,
+     0.607
+    ]
+   },
+   "unanimously_approved": {
+    "n_claims": 135,
+    "n_unsupported": 38,
+    "unsupported_share": 0.281,
+    "boot95": [
+     0.226,
+     0.329
+    ]
+   },
+   "unsupported_missed_at_reference": 42,
+   "of_those_missed_in_all_nine": 38,
+   "persistent_share_of_reference_misses": {
+    "estimate": 0.905,
+    "boot95": [
+     0.808,
+     0.977
+    ]
+   },
+   "risk_coverage": [
+    {
+     "min_agree_of_9": 9,
+     "coverage": 0.97,
+     "error_rate_modal": 0.196
+    },
+    {
+     "min_agree_of_9": 8,
+     "coverage": 0.975,
+     "error_rate_modal": 0.195
+    },
+    {
+     "min_agree_of_9": 7,
+     "coverage": 0.99,
+     "error_rate_modal": 0.207
+    },
+    {
+     "min_agree_of_9": 6,
+     "coverage": 0.995,
+     "error_rate_modal": 0.211
+    },
+    {
+     "min_agree_of_9": 5,
+     "coverage": 1.0,
+     "error_rate_modal": 0.215
+    }
+   ],
+   "ties_in_modal_verdict": 0,
+   "invalid_calls": 0
+  },
+  "qwen25_7b": {
+   "levels_present": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "by_agreement": [
+    {
+     "agree_of_9": 5,
+     "n_claims": 1,
+     "n_unsupported": 1,
+     "modal_errors": 0,
+     "accuracy": 1.0,
+     "modal_false_acceptances": 0,
+     "false_acceptance_rate": 0.0
+    },
+    {
+     "agree_of_9": 6,
+     "n_claims": 1,
+     "n_unsupported": 0,
+     "modal_errors": 0,
+     "accuracy": 1.0,
+     "modal_false_acceptances": 0,
+     "false_acceptance_rate": null
+    },
+    {
+     "agree_of_9": 7,
+     "n_claims": 2,
+     "n_unsupported": 2,
+     "modal_errors": 1,
+     "accuracy": 0.5,
+     "modal_false_acceptances": 1,
+     "false_acceptance_rate": 0.5
+    },
+    {
+     "agree_of_9": 8,
+     "n_claims": 1,
+     "n_unsupported": 1,
+     "modal_errors": 1,
+     "accuracy": 0.0,
+     "modal_false_acceptances": 1,
+     "false_acceptance_rate": 1.0
+    },
+    {
+     "agree_of_9": 9,
+     "n_claims": 195,
+     "n_unsupported": 98,
+     "modal_errors": 21,
+     "accuracy": 0.892,
+     "modal_false_acceptances": 21,
+     "false_acceptance_rate": 0.214
+    }
+   ],
+   "overall_modal_error_rate": 0.115,
+   "auroc_error_from_disagreement": {
+    "estimate": 0.534,
+    "boot95": [
+     0.486,
+     0.599
+    ]
+   },
+   "unanimously_approved": {
+    "n_claims": 118,
+    "n_unsupported": 21,
+    "unsupported_share": 0.178,
+    "boot95": [
+     0.119,
+     0.232
+    ]
+   },
+   "unsupported_missed_at_reference": 24,
+   "of_those_missed_in_all_nine": 21,
+   "persistent_share_of_reference_misses": {
+    "estimate": 0.875,
+    "boot95": [
+     0.72,
+     1.0
+    ]
+   },
+   "risk_coverage": [
+    {
+     "min_agree_of_9": 9,
+     "coverage": 0.975,
+     "error_rate_modal": 0.108
+    },
+    {
+     "min_agree_of_9": 8,
+     "coverage": 0.98,
+     "error_rate_modal": 0.112
+    },
+    {
+     "min_agree_of_9": 7,
+     "coverage": 0.99,
+     "error_rate_modal": 0.116
+    },
+    {
+     "min_agree_of_9": 6,
+     "coverage": 0.995,
+     "error_rate_modal": 0.116
+    },
+    {
+     "min_agree_of_9": 5,
+     "coverage": 1.0,
+     "error_rate_modal": 0.115
+    }
+   ],
+   "ties_in_modal_verdict": 0,
+   "invalid_calls": 0
+  }
+ }
+}
