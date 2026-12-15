@@ -1,0 +1,174 @@
+{
+ "n_claims": 578,
+ "bootstrap": {
+  "B": 2000,
+  "seed": 20261215,
+  "unit": "source_id"
+ },
+ "contrasts": {
+  "qwen25_7b_minus_llama3_8b": {
+   "sensitivity": {
+    "difference": 0.2110726643598615,
+    "ci95": [
+     0.14515416619172458,
+     0.27174510272336355
+    ]
+   },
+   "specificity": {
+    "difference": -0.15916955017301038,
+    "ci95": [
+     -0.22457650749390035,
+     -0.08954985456106056
+    ]
+   },
+   "balanced_accuracy": {
+    "difference": 0.02595155709342556,
+    "ci95": [
+     -0.020885913722213916,
+     0.07015987822268044
+    ]
+   },
+   "pairs_unsupported_only_first_flags": 66,
+   "pairs_unsupported_only_second_flags": 5,
+   "supported_only_first_wrongly_flags": 59,
+   "supported_only_second_wrongly_flags": 13
+  },
+  "llama3_70b_minus_llama3_8b": {
+   "sensitivity": {
+    "difference": 0.17993079584775085,
+    "ci95": [
+     0.11071648462608816,
+     0.25266903914590744
+    ]
+   },
+   "specificity": {
+    "difference": -0.04498269896193763,
+    "ci95": [
+     -0.09765300059417706,
+     0.01111318407960194
+    ]
+   },
+   "balanced_accuracy": {
+    "difference": 0.06747404844290661,
+    "ci95": [
+     0.026050295893271718,
+     0.11129783840040897
+    ]
+   },
+   "pairs_unsupported_only_first_flags": 63,
+   "pairs_unsupported_only_second_flags": 11,
+   "supported_only_first_wrongly_flags": 32,
+   "supported_only_second_wrongly_flags": 19
+  },
+  "qwen25_72b_minus_qwen25_7b": {
+   "sensitivity": {
+    "difference": -0.10034602076124566,
+    "ci95": [
+     -0.1458371350364964,
+     -0.04224760326665886
+    ]
+   },
+   "specificity": {
+    "difference": 0.08304498269896199,
+    "ci95": [
+     0.0174041229184389,
+     0.14983471812740098
+    ]
+   },
+   "balanced_accuracy": {
+    "difference": -0.00865051903114189,
+    "ci95": [
+     -0.04782137211223454,
+     0.03731931112365883
+    ]
+   },
+   "pairs_unsupported_only_first_flags": 10,
+   "pairs_unsupported_only_second_flags": 39,
+   "supported_only_first_wrongly_flags": 32,
+   "supported_only_second_wrongly_flags": 56
+  },
+  "qwen25_32b_minus_qwen25_7b": {
+   "sensitivity": {
+    "difference": -0.0692041522491349,
+    "ci95": [
+     -0.1134038897419024,
+     -0.014285714285714235
+    ]
+   },
+   "specificity": {
+    "difference": 0.16955017301038067,
+    "ci95": [
+     0.10565971299495092,
+     0.236488302818948
+    ]
+   },
+   "balanced_accuracy": {
+    "difference": 0.05017301038062283,
+    "ci95": [
+     0.01257180819489507,
+     0.09350630477611326
+    ]
+   },
+   "pairs_unsupported_only_first_flags": 8,
+   "pairs_unsupported_only_second_flags": 28,
+   "supported_only_first_wrongly_flags": 13,
+   "supported_only_second_wrongly_flags": 62
+  },
+  "llama3_70b_minus_qwen25_72b": {
+   "sensitivity": {
+    "difference": 0.06920415224913501,
+    "ci95": [
+     0.015933105522573723,
+     0.11282258064516121
+    ]
+   },
+   "specificity": {
+    "difference": 0.03114186851211076,
+    "ci95": [
+     -0.026549407579454846,
+     0.08547087980173484
+    ]
+   },
+   "balanced_accuracy": {
+    "difference": 0.05017301038062294,
+    "ci95": [
+     0.008433255102588208,
+     0.08474902030385192
+    ]
+   },
+   "pairs_unsupported_only_first_flags": 29,
+   "pairs_unsupported_only_second_flags": 9,
+   "supported_only_first_wrongly_flags": 24,
+   "supported_only_second_wrongly_flags": 33
+  }
+ },
+ "difference_in_gains": {
+  "sensitivity": {
+   "llama_8b_to_70b": 0.17993079584775085,
+   "qwen_7b_to_72b": -0.10034602076124566,
+   "difference": 0.2802768166089965,
+   "ci95": [
+    0.17920198571540688,
+    0.3659308851094958
+   ]
+  },
+  "specificity": {
+   "llama_8b_to_70b": -0.04498269896193763,
+   "qwen_7b_to_72b": 0.08304498269896199,
+   "difference": -0.12802768166089962,
+   "ci95": [
+    -0.22697368421052633,
+    -0.03211514778325138
+   ]
+  },
+  "balanced_accuracy": {
+   "llama_8b_to_70b": 0.06747404844290661,
+   "qwen_7b_to_72b": -0.00865051903114189,
+   "difference": 0.0761245674740485,
+   "ci95": [
+    0.005134294521371311,
+    0.13947063874412366
+   ]
+  }
+ }
+}
