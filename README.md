@@ -135,3 +135,14 @@ The script ends by running `code/analysis_scale.py`, which writes `data/results_
 
 Code: MIT. Annotations and derived data: CC BY 4.0. MedQuAD text keeps its original terms.
 Citation details will be added after peer review.
+
+## Phase 2 (external benchmark and second NLI baseline; exploratory, specified before the run in `notes/phase2_plan.md`)
+
+```bash
+./setup_nli_env.sh                  # once: ~/venv_nli with torch + transformers
+./run_phase2_h200.sh nli            # second NLI verifier on MedQuAD Set B (data/results_nli_second.json) and both verifiers on RAGTruth
+./run_phase2_h200.sh pilot          # 5 RAGTruth claims through Qwen2.5 7B: timing and parse check
+nohup ./run_phase2_h200.sh judges > logs/phase2_judges.log 2>&1 &   # 5 judges on RAGTruth; resumable
+./run_phase2_h200.sh analyse        # writes data/results_ragtruth.json
+```
+Needs the GGUF files from `get_models.sh` and `get_models_scale.sh`. RAGTruth is cloned from https://github.com/ParticleMedia/RAGTruth into `data/external/` (not committed; the commit hash is stored in `data/ragtruth/ragtruth_commit.txt`).

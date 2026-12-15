@@ -1,0 +1,14 @@
+{
+  "n_items": 44,
+  "raw_agreement": 1.0,
+  "cohens_kappa": 1.0,
+  "n_disagreements": 0,
+  "label_counts_reviewer1": {
+    "supported": 31,
+    "unsupported": 13
+  },
+  "label_counts_reviewer2": {
+    "supported": 31,
+    "unsupported": 13
+  }
+}

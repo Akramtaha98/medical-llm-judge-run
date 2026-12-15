@@ -1,3 +1,4 @@
 *.gguf
 .venv/
 __pycache__/
+data/external/
