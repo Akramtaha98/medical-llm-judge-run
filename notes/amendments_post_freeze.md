@@ -1,0 +1,33 @@
+# Post-freeze additions (not part of the frozen protocol)
+
+This file records analyses added after the primary analysis and after the protocol freeze of 2026-11-26. It supplements, and does not replace, `protocol_amendments.md`, which is on the freeze list and was not edited. Every result below is exploratory and uncorrected for multiple testing.
+
+## 1. NLI verifier baseline
+- Code: `code/nli_baseline.py`; output: `data/results_nli.json`.
+- Model: public cross-encoder MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli, revision `b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7`, not fine-tuned.
+- Threshold tau = 0.0963 fixed on the 44 labelled development claims only (`data/labels_dev/`); no Set A or Set B claim was used to choose it.
+- Compared with the Llama 3 8B and Qwen2.5 7B reference-condition verdicts (paired bootstrap, exact McNemar).
+- Reported in the manuscript as the "NLI verifier baseline" (Methods and Results).
+
+## 2. Larger-judge scale ablation
+- Plan: `writing/4_notes/scale_ablation_plan.md` (written before the larger runs were analysed).
+- Models (Q4_K_M GGUF, pinned revisions in `get_models_scale.sh`): Meta-Llama-3-70B-Instruct, Qwen2.5-72B-Instruct, Qwen2.5-32B-Instruct.
+- Settings identical to the primary study: items `data/items.csv`, prompts P1 to P3, seeds 17/29/43, temperature 0.3, greedy arm, parser; only the model changed.
+- Run on one H200 with llama-cpp-python 0.3.38 (`run_scale_h200.sh`); outputs in `data/runs_scale/`, analysis `code/analysis_scale.py`, results `data/results_scale.json`.
+- Archive integrity: `scale_results_all.tar.gz` SHA-256 `e70f56309be46f3ada57ff6c062b3dcbb2ab4b7b76932560df46cf66c15f9460`; every run file has the expected row count (3,420 sampled and 1,140 greedy rows per judge).
+- Operational deviation: while the Qwen2.5-32B sampled arm was still running, a manual second worker wrote to the same greedy file, which left 340 duplicate rows (1,480 rows, 1,140 unique, 0 label conflicts). Duplicates were removed and the original is kept in `data/runs_scale_bak/qwen25_32b_greedy.with_duplicates`.
+- Result summary (Set B reference condition): Llama 3 70B 82/102 (8B: 60/102; paired difference +0.216, exact McNemar p = 1.0e-05); Qwen2.5 72B 80/102 (+0.020 over 7B, p = 0.79); Qwen2.5 32B 79/102 (+0.010, p = 1.0); specificity 98/98 for all three; 0/5 on Set A for all three.
+- Limits: no new human labels, so Set A (5 unsupported claims) is unchanged; one quantization level; results do not extend beyond these models and prompts.
+
+## 3. Post hoc analyses of stored predictions (2026-12-15)
+- Added after an internal pre-submission review; no model was run. Code: `code/analysis_posthoc.py`; output: `data/results_posthoc.json`.
+- Set B, reference condition (P1, seed 17; sampled arm), all five judges and the NLI verifier: pair-level accuracy (98 questions with one supported and one unsupported claim; question-level bootstrap within source strata, 2,000 samples), persistent false acceptance (the prespecified always-wrong cell over 9 conditions), balanced accuracy, MCC, Wilson intervals for proportions at the boundary.
+- Combined rules: either-flags (Llama 8B or Qwen 7B; Qwen 7B or NLI; Llama 8B or NLI), at least two of three, and review of disagreements (Qwen 7B vs NLI; Qwen 7B vs Llama 8B). The review rows assume every referred claim is decided correctly by a person and are best-case figures; no human review was run.
+- Holm adjustment of the exploratory exact McNemar p values within four families (larger vs smaller judge; NLI vs small judges; larger judges vs NLI; NLI vs small judges by edit type). No conclusion changed.
+- Result summary: pair accuracy 0.582 (Llama 8B), 0.765 (Qwen 7B), 0.816 (Llama 70B), 0.520 (NLI); Qwen 7B/NLI disagreements 56 of 200 claims, leaving 8 of 102 unsupported claims undetected under ideal review (Qwen 7B alone: 24).
+- Also changed: manuscript title; Table 1 (working files) moved to the supplement; amendment table added to the supplement.
+- Limits: chosen after all judge outputs were known; exploratory; Set B is about half unsupported, so referral shares do not transfer to natural prevalence.
+
+## Open integrity items (not changed)
+- `data/models/MODEL_SHA256_scale.txt` lists 8 of the 18 downloaded model files; rerun `sha256sum` on the server over all 18 files to complete it.
+- Freeze-hash mismatches in `data/FREEZE.json`, explained (checked 2026-12-15; neither file was edited): `data/corpus/selected.csv` reproduces the frozen hash when its CRLF line endings are read as LF; `writing/4_notes/protocol_amendments.md` reproduces it when Amendment 6 (appended 2026-11-27) is removed, keeping one trailing newline. The other 16 files match byte for byte.

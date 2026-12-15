@@ -1,0 +1,426 @@
+{
+  "note": "post hoc, exploratory, uncorrected; Set B; no new inference",
+  "single": {
+    "llama3_70b": {
+      "detected": 82,
+      "unsupported": 102,
+      "false_alarms": 0,
+      "supported": 98,
+      "sensitivity": 0.804,
+      "specificity": 1.0,
+      "specificity_wilson": [
+        0.962,
+        1.0
+      ],
+      "balanced_accuracy": 0.902,
+      "mcc": 0.817,
+      "flagged_workload": 0.41
+    },
+    "llama3_8b": {
+      "detected": 60,
+      "unsupported": 102,
+      "false_alarms": 1,
+      "supported": 98,
+      "sensitivity": 0.588,
+      "specificity": 0.99,
+      "specificity_wilson": [
+        0.944,
+        0.998
+      ],
+      "balanced_accuracy": 0.789,
+      "mcc": 0.628,
+      "flagged_workload": 0.305
+    },
+    "qwen25_32b": {
+      "detected": 79,
+      "unsupported": 102,
+      "false_alarms": 0,
+      "supported": 98,
+      "sensitivity": 0.775,
+      "specificity": 1.0,
+      "specificity_wilson": [
+        0.962,
+        1.0
+      ],
+      "balanced_accuracy": 0.887,
+      "mcc": 0.792,
+      "flagged_workload": 0.395
+    },
+    "qwen25_72b": {
+      "detected": 80,
+      "unsupported": 102,
+      "false_alarms": 0,
+      "supported": 98,
+      "sensitivity": 0.784,
+      "specificity": 1.0,
+      "specificity_wilson": [
+        0.962,
+        1.0
+      ],
+      "balanced_accuracy": 0.892,
+      "mcc": 0.8,
+      "flagged_workload": 0.4
+    },
+    "qwen25_7b": {
+      "detected": 78,
+      "unsupported": 102,
+      "false_alarms": 0,
+      "supported": 98,
+      "sensitivity": 0.765,
+      "specificity": 1.0,
+      "specificity_wilson": [
+        0.962,
+        1.0
+      ],
+      "balanced_accuracy": 0.882,
+      "mcc": 0.784,
+      "flagged_workload": 0.39
+    },
+    "nli": {
+      "detected": 81,
+      "unsupported": 102,
+      "false_alarms": 27,
+      "supported": 98,
+      "sensitivity": 0.794,
+      "specificity": 0.724,
+      "specificity_wilson": [
+        0.629,
+        0.803
+      ],
+      "balanced_accuracy": 0.759,
+      "mcc": 0.52,
+      "flagged_workload": 0.54
+    }
+  },
+  "pair_level": {
+    "llama3_70b": {
+      "pairs": 98,
+      "both_correct": 80,
+      "both_accepted": 18,
+      "both_rejected": 0,
+      "reversed": 0,
+      "pair_accuracy": 0.816,
+      "ci95_question_bootstrap": [
+        0.735,
+        0.888
+      ]
+    },
+    "llama3_8b": {
+      "pairs": 98,
+      "both_correct": 57,
+      "both_accepted": 40,
+      "both_rejected": 1,
+      "reversed": 0,
+      "pair_accuracy": 0.582,
+      "ci95_question_bootstrap": [
+        0.48,
+        0.673
+      ]
+    },
+    "qwen25_32b": {
+      "pairs": 98,
+      "both_correct": 77,
+      "both_accepted": 21,
+      "both_rejected": 0,
+      "reversed": 0,
+      "pair_accuracy": 0.786,
+      "ci95_question_bootstrap": [
+        0.704,
+        0.867
+      ]
+    },
+    "qwen25_72b": {
+      "pairs": 98,
+      "both_correct": 78,
+      "both_accepted": 20,
+      "both_rejected": 0,
+      "reversed": 0,
+      "pair_accuracy": 0.796,
+      "ci95_question_bootstrap": [
+        0.714,
+        0.867
+      ]
+    },
+    "qwen25_7b": {
+      "pairs": 98,
+      "both_correct": 75,
+      "both_accepted": 23,
+      "both_rejected": 0,
+      "reversed": 0,
+      "pair_accuracy": 0.765,
+      "ci95_question_bootstrap": [
+        0.684,
+        0.847
+      ]
+    },
+    "nli": {
+      "pairs": 98,
+      "both_correct": 51,
+      "both_accepted": 20,
+      "both_rejected": 27,
+      "reversed": 0,
+      "pair_accuracy": 0.52,
+      "ci95_question_bootstrap": [
+        0.418,
+        0.622
+      ]
+    }
+  },
+  "persistent_false_acceptance": {
+    "llama3_70b": {
+      "accepted_all_9": 19,
+      "unsupported": 102,
+      "rate": 0.186,
+      "wilson": [
+        0.123,
+        0.273
+      ]
+    },
+    "llama3_8b": {
+      "accepted_all_9": 38,
+      "unsupported": 102,
+      "rate": 0.373,
+      "wilson": [
+        0.285,
+        0.469
+      ]
+    },
+    "qwen25_32b": {
+      "accepted_all_9": 19,
+      "unsupported": 102,
+      "rate": 0.186,
+      "wilson": [
+        0.123,
+        0.273
+      ]
+    },
+    "qwen25_72b": {
+      "accepted_all_9": 20,
+      "unsupported": 102,
+      "rate": 0.196,
+      "wilson": [
+        0.131,
+        0.284
+      ]
+    },
+    "qwen25_7b": {
+      "accepted_all_9": 21,
+      "unsupported": 102,
+      "rate": 0.206,
+      "wilson": [
+        0.139,
+        0.294
+      ]
+    }
+  },
+  "hybrid": {
+    "llama8b_OR_qwen7b": {
+      "detected": 79,
+      "unsupported": 102,
+      "false_alarms": 1,
+      "supported": 98,
+      "sensitivity": 0.775,
+      "specificity": 0.99,
+      "specificity_wilson": [
+        0.944,
+        0.998
+      ],
+      "balanced_accuracy": 0.882,
+      "mcc": 0.78,
+      "flagged_workload": 0.4
+    },
+    "qwen7b_OR_nli": {
+      "detected": 94,
+      "unsupported": 102,
+      "false_alarms": 27,
+      "supported": 98,
+      "sensitivity": 0.922,
+      "specificity": 0.724,
+      "specificity_wilson": [
+        0.629,
+        0.803
+      ],
+      "balanced_accuracy": 0.823,
+      "mcc": 0.661,
+      "flagged_workload": 0.605
+    },
+    "llama8b_OR_nli": {
+      "detected": 88,
+      "unsupported": 102,
+      "false_alarms": 28,
+      "supported": 98,
+      "sensitivity": 0.863,
+      "specificity": 0.714,
+      "specificity_wilson": [
+        0.618,
+        0.794
+      ],
+      "balanced_accuracy": 0.789,
+      "mcc": 0.584,
+      "flagged_workload": 0.58
+    },
+    "majority_2_of_3": {
+      "detected": 73,
+      "unsupported": 102,
+      "false_alarms": 0,
+      "supported": 98,
+      "sensitivity": 0.716,
+      "specificity": 1.0,
+      "specificity_wilson": [
+        0.962,
+        1.0
+      ],
+      "balanced_accuracy": 0.858,
+      "mcc": 0.743,
+      "flagged_workload": 0.365
+    }
+  },
+  "escalation": {
+    "qwen7b_vs_nli": {
+      "referred": 56,
+      "referred_share": 0.28,
+      "unsupported_auto_accepted": 8,
+      "supported_auto_rejected": 0
+    },
+    "qwen7b_vs_llama8b": {
+      "referred": 21,
+      "referred_share": 0.105,
+      "unsupported_auto_accepted": 23,
+      "supported_auto_rejected": 0
+    }
+  },
+  "multiplicity": [
+    {
+      "family": "A",
+      "comparison": "Llama 3 70B vs smaller same-family judge, sensitivity",
+      "p": 1.049041748046875e-05,
+      "p_holm": 6.29425048828125e-05
+    },
+    {
+      "family": "A",
+      "comparison": "Llama 3 70B vs smaller same-family judge, specificity",
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "family": "A",
+      "comparison": "Qwen2.5 32B vs smaller same-family judge, sensitivity",
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "family": "A",
+      "comparison": "Qwen2.5 32B vs smaller same-family judge, specificity",
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "family": "A",
+      "comparison": "Qwen2.5 72B vs smaller same-family judge, sensitivity",
+      "p": 0.79052734375,
+      "p_holm": 1.0
+    },
+    {
+      "family": "A",
+      "comparison": "Qwen2.5 72B vs smaller same-family judge, specificity",
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "family": "B",
+      "comparison": "NLI verifier vs Llama 3 8B, sensitivity",
+      "p": 0.0005082604475319386,
+      "p_holm": 0.001016520895063877
+    },
+    {
+      "family": "B",
+      "comparison": "NLI verifier vs Llama 3 8B, specificity",
+      "p": 2.1606683731079102e-07,
+      "p_holm": 6.48200511932373e-07
+    },
+    {
+      "family": "B",
+      "comparison": "NLI verifier vs Qwen2.5 7B, sensitivity",
+      "p": 0.711071103811264,
+      "p_holm": 0.711071103811264
+    },
+    {
+      "family": "B",
+      "comparison": "NLI verifier vs Qwen2.5 7B, specificity",
+      "p": 1.4901161193847656e-08,
+      "p_holm": 5.960464477539063e-08
+    },
+    {
+      "family": "C",
+      "comparison": "Llama 3 70B vs NLI verifier, sensitivity",
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "family": "C",
+      "comparison": "Llama 3 70B vs NLI verifier, specificity",
+      "p": 1.4901161193847656e-08,
+      "p_holm": 8.940696716308594e-08
+    },
+    {
+      "family": "C",
+      "comparison": "Qwen2.5 32B vs NLI verifier, sensitivity",
+      "p": 0.8388197422027588,
+      "p_holm": 1.0
+    },
+    {
+      "family": "C",
+      "comparison": "Qwen2.5 32B vs NLI verifier, specificity",
+      "p": 1.4901161193847656e-08,
+      "p_holm": 8.940696716308594e-08
+    },
+    {
+      "family": "C",
+      "comparison": "Qwen2.5 72B vs NLI verifier, sensitivity",
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "family": "C",
+      "comparison": "Qwen2.5 72B vs NLI verifier, specificity",
+      "p": 1.4901161193847656e-08,
+      "p_holm": 8.940696716308594e-08
+    },
+    {
+      "family": "D",
+      "comparison": "NLI verifier vs Llama 3 8B, contradiction",
+      "p": 0.375,
+      "p_holm": 1.0
+    },
+    {
+      "family": "D",
+      "comparison": "NLI verifier vs Llama 3 8B, addition",
+      "p": 3.814697265625e-06,
+      "p_holm": 2.288818359375e-05
+    },
+    {
+      "family": "D",
+      "comparison": "NLI verifier vs Llama 3 8B, strengthening",
+      "p": 0.34375,
+      "p_holm": 1.0
+    },
+    {
+      "family": "D",
+      "comparison": "NLI verifier vs Qwen2.5 7B, contradiction",
+      "p": 0.125,
+      "p_holm": 0.625
+    },
+    {
+      "family": "D",
+      "comparison": "NLI verifier vs Qwen2.5 7B, addition",
+      "p": 0.210113525390625,
+      "p_holm": 0.8404541015625
+    },
+    {
+      "family": "D",
+      "comparison": "NLI verifier vs Qwen2.5 7B, strengthening",
+      "p": 1.0,
+      "p_holm": 1.0
+    }
+  ]
+}
