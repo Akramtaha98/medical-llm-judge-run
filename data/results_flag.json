@@ -1,0 +1,293 @@
+{
+ "set_B": {
+  "llama3_8b": {
+   "n": 200,
+   "flagged": 6,
+   "modal_errors": 43,
+   "flag_rate": {
+    "k": 6,
+    "n": 200,
+    "estimate": 0.03,
+    "wilson95": [
+     0.014,
+     0.064
+    ]
+   },
+   "precision": {
+    "k": 5,
+    "n": 6,
+    "estimate": 0.833,
+    "wilson95": [
+     0.436,
+     0.97
+    ]
+   },
+   "recall": {
+    "k": 5,
+    "n": 43,
+    "estimate": 0.116,
+    "wilson95": [
+     0.051,
+     0.245
+    ]
+   },
+   "error_rate_unflagged": {
+    "k": 38,
+    "n": 194,
+    "estimate": 0.196,
+    "wilson95": [
+     0.146,
+     0.257
+    ]
+   }
+  },
+  "qwen25_7b": {
+   "n": 200,
+   "flagged": 5,
+   "modal_errors": 23,
+   "flag_rate": {
+    "k": 5,
+    "n": 200,
+    "estimate": 0.025,
+    "wilson95": [
+     0.011,
+     0.057
+    ]
+   },
+   "precision": {
+    "k": 2,
+    "n": 5,
+    "estimate": 0.4,
+    "wilson95": [
+     0.118,
+     0.769
+    ]
+   },
+   "recall": {
+    "k": 2,
+    "n": 23,
+    "estimate": 0.087,
+    "wilson95": [
+     0.024,
+     0.268
+    ]
+   },
+   "error_rate_unflagged": {
+    "k": 21,
+    "n": 195,
+    "estimate": 0.108,
+    "wilson95": [
+     0.072,
+     0.159
+    ]
+   }
+  }
+ },
+ "ragtruth": {
+  "llama3_70b": {
+   "n": 578,
+   "flagged": 22,
+   "modal_errors": 123,
+   "flag_rate": {
+    "k": 22,
+    "n": 578,
+    "estimate": 0.038,
+    "wilson95": [
+     0.025,
+     0.057
+    ]
+   },
+   "precision": {
+    "k": 10,
+    "n": 22,
+    "estimate": 0.455,
+    "wilson95": [
+     0.269,
+     0.653
+    ]
+   },
+   "recall": {
+    "k": 10,
+    "n": 123,
+    "estimate": 0.081,
+    "wilson95": [
+     0.045,
+     0.143
+    ]
+   },
+   "error_rate_unflagged": {
+    "k": 113,
+    "n": 556,
+    "estimate": 0.203,
+    "wilson95": [
+     0.172,
+     0.239
+    ]
+   }
+  },
+  "llama3_8b": {
+   "n": 578,
+   "flagged": 62,
+   "modal_errors": 159,
+   "flag_rate": {
+    "k": 62,
+    "n": 578,
+    "estimate": 0.107,
+    "wilson95": [
+     0.085,
+     0.135
+    ]
+   },
+   "precision": {
+    "k": 32,
+    "n": 62,
+    "estimate": 0.516,
+    "wilson95": [
+     0.394,
+     0.636
+    ]
+   },
+   "recall": {
+    "k": 32,
+    "n": 159,
+    "estimate": 0.201,
+    "wilson95": [
+     0.146,
+     0.27
+    ]
+   },
+   "error_rate_unflagged": {
+    "k": 127,
+    "n": 516,
+    "estimate": 0.246,
+    "wilson95": [
+     0.211,
+     0.285
+    ]
+   }
+  },
+  "qwen25_32b": {
+   "n": 578,
+   "flagged": 36,
+   "modal_errors": 112,
+   "flag_rate": {
+    "k": 36,
+    "n": 578,
+    "estimate": 0.062,
+    "wilson95": [
+     0.045,
+     0.085
+    ]
+   },
+   "precision": {
+    "k": 15,
+    "n": 36,
+    "estimate": 0.417,
+    "wilson95": [
+     0.271,
+     0.578
+    ]
+   },
+   "recall": {
+    "k": 15,
+    "n": 112,
+    "estimate": 0.134,
+    "wilson95": [
+     0.083,
+     0.209
+    ]
+   },
+   "error_rate_unflagged": {
+    "k": 97,
+    "n": 542,
+    "estimate": 0.179,
+    "wilson95": [
+     0.149,
+     0.213
+    ]
+   }
+  },
+  "qwen25_72b": {
+   "n": 578,
+   "flagged": 29,
+   "modal_errors": 149,
+   "flag_rate": {
+    "k": 29,
+    "n": 578,
+    "estimate": 0.05,
+    "wilson95": [
+     0.035,
+     0.071
+    ]
+   },
+   "precision": {
+    "k": 13,
+    "n": 29,
+    "estimate": 0.448,
+    "wilson95": [
+     0.284,
+     0.625
+    ]
+   },
+   "recall": {
+    "k": 13,
+    "n": 149,
+    "estimate": 0.087,
+    "wilson95": [
+     0.052,
+     0.144
+    ]
+   },
+   "error_rate_unflagged": {
+    "k": 136,
+    "n": 549,
+    "estimate": 0.248,
+    "wilson95": [
+     0.213,
+     0.286
+    ]
+   }
+  },
+  "qwen25_7b": {
+   "n": 578,
+   "flagged": 31,
+   "modal_errors": 145,
+   "flag_rate": {
+    "k": 31,
+    "n": 578,
+    "estimate": 0.054,
+    "wilson95": [
+     0.038,
+     0.075
+    ]
+   },
+   "precision": {
+    "k": 13,
+    "n": 31,
+    "estimate": 0.419,
+    "wilson95": [
+     0.264,
+     0.592
+    ]
+   },
+   "recall": {
+    "k": 13,
+    "n": 145,
+    "estimate": 0.09,
+    "wilson95": [
+     0.053,
+     0.147
+    ]
+   },
+   "error_rate_unflagged": {
+    "k": 132,
+    "n": 547,
+    "estimate": 0.241,
+    "wilson95": [
+     0.207,
+     0.279
+    ]
+   }
+  }
+ }
+}

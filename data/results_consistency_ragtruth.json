@@ -1,0 +1,427 @@
+{
+ "n_sentences": 578,
+ "n_unsupported": 289,
+ "n_source_questions": 135,
+ "bootstrap": {
+  "B": 2000,
+  "seed": 17,
+  "unit": "source question"
+ },
+ "judges": {
+  "llama3_70b": {
+   "by_agreement": [
+    {
+     "agree_of_9": 5,
+     "n_sentences": 3,
+     "modal_errors": 1
+    },
+    {
+     "agree_of_9": 6,
+     "n_sentences": 5,
+     "modal_errors": 4
+    },
+    {
+     "agree_of_9": 7,
+     "n_sentences": 8,
+     "modal_errors": 4
+    },
+    {
+     "agree_of_9": 8,
+     "n_sentences": 6,
+     "modal_errors": 1
+    },
+    {
+     "agree_of_9": 9,
+     "n_sentences": 556,
+     "modal_errors": 113
+    }
+   ],
+   "n_unanimous_all_nine": 556,
+   "auroc_error_from_disagreement": {
+    "estimate": 0.528,
+    "boot95": [
+     0.505,
+     0.553
+    ]
+   },
+   "unanimously_approved": {
+    "n": 264,
+    "n_unsupported": 52,
+    "share": 0.197,
+    "boot95": [
+     0.143,
+     0.253
+    ]
+   },
+   "unsupported_missed_at_reference": 54,
+   "missed_in_all_nine": 52,
+   "persistent_share_of_reference_misses": {
+    "estimate": 0.963,
+    "boot95": [
+     0.909,
+     1.0
+    ]
+   },
+   "risk_coverage": [
+    {
+     "min_agree": 9,
+     "coverage": 0.962,
+     "error_rate": 0.203
+    },
+    {
+     "min_agree": 8,
+     "coverage": 0.972,
+     "error_rate": 0.203
+    },
+    {
+     "min_agree": 7,
+     "coverage": 0.986,
+     "error_rate": 0.207
+    },
+    {
+     "min_agree": 6,
+     "coverage": 0.995,
+     "error_rate": 0.212
+    },
+    {
+     "min_agree": 5,
+     "coverage": 1.0,
+     "error_rate": 0.213
+    }
+   ],
+   "modal_error_rate": 0.213
+  },
+  "llama3_8b": {
+   "by_agreement": [
+    {
+     "agree_of_9": 5,
+     "n_sentences": 7,
+     "modal_errors": 3
+    },
+    {
+     "agree_of_9": 6,
+     "n_sentences": 39,
+     "modal_errors": 22
+    },
+    {
+     "agree_of_9": 7,
+     "n_sentences": 5,
+     "modal_errors": 2
+    },
+    {
+     "agree_of_9": 8,
+     "n_sentences": 11,
+     "modal_errors": 5
+    },
+    {
+     "agree_of_9": 9,
+     "n_sentences": 516,
+     "modal_errors": 127
+    }
+   ],
+   "n_unanimous_all_nine": 516,
+   "auroc_error_from_disagreement": {
+    "estimate": 0.565,
+    "boot95": [
+     0.528,
+     0.604
+    ]
+   },
+   "unanimously_approved": {
+    "n": 303,
+    "n_unsupported": 81,
+    "share": 0.267,
+    "boot95": [
+     0.199,
+     0.339
+    ]
+   },
+   "unsupported_missed_at_reference": 106,
+   "missed_in_all_nine": 81,
+   "persistent_share_of_reference_misses": {
+    "estimate": 0.764,
+    "boot95": [
+     0.614,
+     0.901
+    ]
+   },
+   "risk_coverage": [
+    {
+     "min_agree": 9,
+     "coverage": 0.893,
+     "error_rate": 0.246
+    },
+    {
+     "min_agree": 8,
+     "coverage": 0.912,
+     "error_rate": 0.25
+    },
+    {
+     "min_agree": 7,
+     "coverage": 0.92,
+     "error_rate": 0.252
+    },
+    {
+     "min_agree": 6,
+     "coverage": 0.988,
+     "error_rate": 0.273
+    },
+    {
+     "min_agree": 5,
+     "coverage": 1.0,
+     "error_rate": 0.275
+    }
+   ],
+   "modal_error_rate": 0.275
+  },
+  "qwen25_32b": {
+   "by_agreement": [
+    {
+     "agree_of_9": 5,
+     "n_sentences": 3,
+     "modal_errors": 1
+    },
+    {
+     "agree_of_9": 6,
+     "n_sentences": 14,
+     "modal_errors": 8
+    },
+    {
+     "agree_of_9": 7,
+     "n_sentences": 13,
+     "modal_errors": 5
+    },
+    {
+     "agree_of_9": 8,
+     "n_sentences": 6,
+     "modal_errors": 1
+    },
+    {
+     "agree_of_9": 9,
+     "n_sentences": 542,
+     "modal_errors": 97
+    }
+   ],
+   "n_unanimous_all_nine": 542,
+   "auroc_error_from_disagreement": {
+    "estimate": 0.545,
+    "boot95": [
+     0.506,
+     0.587
+    ]
+   },
+   "unanimously_approved": {
+    "n": 277,
+    "n_unsupported": 50,
+    "share": 0.181,
+    "boot95": [
+     0.129,
+     0.234
+    ]
+   },
+   "unsupported_missed_at_reference": 65,
+   "missed_in_all_nine": 50,
+   "persistent_share_of_reference_misses": {
+    "estimate": 0.769,
+    "boot95": [
+     0.622,
+     0.911
+    ]
+   },
+   "risk_coverage": [
+    {
+     "min_agree": 9,
+     "coverage": 0.938,
+     "error_rate": 0.179
+    },
+    {
+     "min_agree": 8,
+     "coverage": 0.948,
+     "error_rate": 0.179
+    },
+    {
+     "min_agree": 7,
+     "coverage": 0.971,
+     "error_rate": 0.184
+    },
+    {
+     "min_agree": 6,
+     "coverage": 0.995,
+     "error_rate": 0.193
+    },
+    {
+     "min_agree": 5,
+     "coverage": 1.0,
+     "error_rate": 0.194
+    }
+   ],
+   "modal_error_rate": 0.194
+  },
+  "qwen25_72b": {
+   "by_agreement": [
+    {
+     "agree_of_9": 5,
+     "n_sentences": 11,
+     "modal_errors": 5
+    },
+    {
+     "agree_of_9": 6,
+     "n_sentences": 5,
+     "modal_errors": 2
+    },
+    {
+     "agree_of_9": 7,
+     "n_sentences": 3,
+     "modal_errors": 0
+    },
+    {
+     "agree_of_9": 8,
+     "n_sentences": 10,
+     "modal_errors": 6
+    },
+    {
+     "agree_of_9": 9,
+     "n_sentences": 549,
+     "modal_errors": 136
+    }
+   ],
+   "n_unanimous_all_nine": 549,
+   "auroc_error_from_disagreement": {
+    "estimate": 0.525,
+    "boot95": [
+     0.498,
+     0.555
+    ]
+   },
+   "unanimously_approved": {
+    "n": 270,
+    "n_unsupported": 67,
+    "share": 0.248,
+    "boot95": [
+     0.175,
+     0.324
+    ]
+   },
+   "unsupported_missed_at_reference": 74,
+   "missed_in_all_nine": 67,
+   "persistent_share_of_reference_misses": {
+    "estimate": 0.905,
+    "boot95": [
+     0.837,
+     0.964
+    ]
+   },
+   "risk_coverage": [
+    {
+     "min_agree": 9,
+     "coverage": 0.95,
+     "error_rate": 0.248
+    },
+    {
+     "min_agree": 8,
+     "coverage": 0.967,
+     "error_rate": 0.254
+    },
+    {
+     "min_agree": 7,
+     "coverage": 0.972,
+     "error_rate": 0.253
+    },
+    {
+     "min_agree": 6,
+     "coverage": 0.981,
+     "error_rate": 0.254
+    },
+    {
+     "min_agree": 5,
+     "coverage": 1.0,
+     "error_rate": 0.258
+    }
+   ],
+   "modal_error_rate": 0.258
+  },
+  "qwen25_7b": {
+   "by_agreement": [
+    {
+     "agree_of_9": 5,
+     "n_sentences": 2,
+     "modal_errors": 1
+    },
+    {
+     "agree_of_9": 6,
+     "n_sentences": 17,
+     "modal_errors": 9
+    },
+    {
+     "agree_of_9": 7,
+     "n_sentences": 6,
+     "modal_errors": 2
+    },
+    {
+     "agree_of_9": 8,
+     "n_sentences": 6,
+     "modal_errors": 1
+    },
+    {
+     "agree_of_9": 9,
+     "n_sentences": 547,
+     "modal_errors": 132
+    }
+   ],
+   "n_unanimous_all_nine": 547,
+   "auroc_error_from_disagreement": {
+    "estimate": 0.525,
+    "boot95": [
+     0.497,
+     0.556
+    ]
+   },
+   "unanimously_approved": {
+    "n": 217,
+    "n_unsupported": 39,
+    "share": 0.18,
+    "boot95": [
+     0.124,
+     0.238
+    ]
+   },
+   "unsupported_missed_at_reference": 45,
+   "missed_in_all_nine": 39,
+   "persistent_share_of_reference_misses": {
+    "estimate": 0.867,
+    "boot95": [
+     0.756,
+     0.955
+    ]
+   },
+   "risk_coverage": [
+    {
+     "min_agree": 9,
+     "coverage": 0.946,
+     "error_rate": 0.241
+    },
+    {
+     "min_agree": 8,
+     "coverage": 0.957,
+     "error_rate": 0.241
+    },
+    {
+     "min_agree": 7,
+     "coverage": 0.967,
+     "error_rate": 0.242
+    },
+    {
+     "min_agree": 6,
+     "coverage": 0.997,
+     "error_rate": 0.25
+    },
+    {
+     "min_agree": 5,
+     "coverage": 1.0,
+     "error_rate": 0.251
+    }
+   ],
+   "modal_error_rate": 0.251
+  }
+ }
+}

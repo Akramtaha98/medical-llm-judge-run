@@ -47,7 +47,7 @@ for j, g in rr.groupby("judge_id"):
 nli = json.load(open(D / "results_nli.json")); tau = nli["meta"]["threshold"]
 fl["nli"] = np.array([nli["claim_scores"][c]["score"] < tau for c in gid])
 def signflip(a, b, mask):
-    """a,b flags; mask selects claims. Statistic: sum over questions of (#a-only - #b-only)."""
+    """a,b = correct-classification indicators (flag for unsupported claims, approval for supported claims); mask selects claims. Statistic: sum over questions of (#a-correct-only - #b-correct-only); positive favours the first judge."""
     d = (a & ~b).astype(int) - (b & ~a).astype(int); d = d[mask]; qq = q[mask]
     qs, inv = np.unique(qq, return_inverse=True); dq = np.bincount(inv, weights=d, minlength=len(qs))
     obs = dq.sum(); nz = dq[dq != 0]
@@ -59,8 +59,9 @@ comps = [("llama3_70b", "llama3_8b"), ("qwen25_7b", "llama3_8b"), ("nli", "llama
 out["setB_clustered_signflip"] = []
 for a, b in comps:
     for cls, m in (("sensitivity (unsupported claims)", yb), ("specificity (supported claims)", ~yb)):
-        obs, p, nd, nq = signflip(fl[a], fl[b], m)
-        out["setB_clustered_signflip"].append({"first": a, "second": b, "class": cls, "net_first_only_minus_second_only": obs, "discordant_claims": nd, "questions_with_discordance": nq, "p_clustered": round(p, 5)})
+        fa, fb = (fl[a], fl[b]) if cls.startswith("sens") else (~fl[a], ~fl[b])
+        obs, p, nd, nq = signflip(fa, fb, m)
+        out["setB_clustered_signflip"].append({"first": a, "second": b, "class": cls, "net_first_correct_only_minus_second_correct_only": obs, "discordant_claims": nd, "questions_with_discordance": nq, "p_clustered": round(p, 5)})
 json.dump(out, open(D / "results_clustered.json", "w"), indent=1)
 for k, v in out["ragtruth"].items(): print(k, v["persistent_false_acceptance"], v["persistent_share_of_reference_misses"])
 for r in out["setB_clustered_signflip"]: print(r)
