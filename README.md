@@ -1,161 +1,155 @@
-<div align="center">
+# Small language models as claim-support judges
 
-# Can small language models catch unsupported claims?
+**Decision stability under minimal prompt and seed variation does not guarantee accuracy: a paired evaluation of small language model judges for medical claim verification**
 
-**A paired evaluation of Llama 3 8B and Qwen2.5 7B as claim-support judges for patient-education answers**
+Code, frozen protocol, prompts, labels, raw judge outputs and analyses. The manuscript is under peer review.
 
-![Task](https://img.shields.io/badge/task-claim%20verification-blue)
-![Data](https://img.shields.io/badge/data-MedQuAD-informational)
-![Models](https://img.shields.io/badge/models-Llama%203%208B%20%7C%20Qwen2.5%207B-lightgrey)
-![Runs](https://img.shields.io/badge/judge%20calls-9%2C120%20valid-success)
-![Protocol](https://img.shields.io/badge/protocol-frozen%202026--11--26-orange)
+> The endpoint is **textual support by a supplied passage**. Nothing here measures clinical safety or the accuracy of the source.
 
-</div>
+## Main finding
 
----
+Llama 3 8B and Qwen2.5 7B rarely changed their verdict across three prompt wordings and three seeds, yet they repeatedly approved unsupported claims.
 
-## Overview
+### Primary results (frozen protocol)
 
-Health-information pages are a common source for patient-facing question answering. An answer can restate one detail correctly and add another that the page never states, and approving the whole answer hides the difference.
+Set B, 102 unsupported and 98 supported claims; prompt P1, seed 17.
 
-This repository holds the code, frozen protocol, prompts, raw judge outputs and analysis for a study of two locally run small language models that decide, claim by claim, whether a source passage **supports** the claim. It answers two questions:
+| Judge | Sensitivity (95% CI) | Specificity | Prompt disagreement | Seed disagreement | Unsupported, approved in all 9 |
+|---|---|---|---|---|---|
+| Llama 3 8B | 0.588 (0.490 to 0.680) | 0.990 | 1.4% | 0.6% | 38 / 102 |
+| Qwen2.5 7B | 0.765 (0.680 to 0.845) | 1.000 | 1.0% | 0.7% | 21 / 102 |
 
-1. **Detection.** How many human-confirmed *unsupported* claims do the judges flag?
-2. **Stability.** How often does a verdict change under equivalent prompt wordings or different sampling seeds?
+- Contradictions were almost always flagged; details added beyond the passage were missed most often (flagged: Llama 4/34, Qwen 17/34; exploratory).
+- Set A (generated answers) held only 5 unsupported claims in 180. Neither judge flagged any, which is too few to estimate sensitivity.
 
-> The endpoint is *textual support by a supplied passage*. The results say nothing about clinical safety or the accuracy of the source.
+### Exploratory results
 
-## Headline results
+| Question | Result |
+|---|---|
+| Other formulations | Placing the claim first lowered sensitivity on Set B (Llama 0.588 to 0.451, Qwen 0.755 to 0.461, new-hardware baseline). The direction did not recur on MedAESQA. |
+| Label log-probabilities | AUROC 0.917 and 0.977 on Set B, against 0.849 (DeBERTa) and 0.864 (BART) for the NLI verifiers. |
+| External medical check (MedAESQA, 594 pairs) | Sensitivity 0.493 and 0.684; unsupported approved in all nine conditions 46.9% and 27.6%; AUROC 0.717 and 0.713. |
+| Larger judges (70B, 72B, 32B) | Sensitivity 0.775 to 0.804 on Set B; 19 or 20 unsupported claims still approved in all nine conditions. |
+| RAGTruth (non-medical) | Every judge approved 13 to 28% of unsupported sentences in all nine conditions. |
 
-Set B (controlled pairs), reference condition: prompt P1, seed 17.
-
-| Judge | Sensitivity (95% CI) | Specificity | Prompt disagreement | Seed disagreement |
-|---|---|---|---|---|
-| Llama 3 8B | 0.588 (0.490 to 0.680) | 0.990 | 1.4% | 0.6% |
-| Qwen2.5 7B | 0.765 (0.680 to 0.845) | 1.000 | 1.0% | 0.7% |
-
-- **Stable but stably wrong.** 38 of 102 (Llama) and 21 of 102 (Qwen) unsupported claims were approved under all nine prompt-and-seed conditions.
-- **Where they miss.** Contradictions are almost always flagged. Details added beyond the passage are mostly missed (Llama 4/34 flagged, Qwen 17/34). The error-type breakdown is exploratory.
-- **No prompt-versus-seed claim.** Disagreement is at most 1.6% and the intervals overlap.
-- **Set A is inconclusive.** Ordinary answers contained only 5 unsupported claims in 180, and neither judge flagged any, so sensitivity cannot be estimated there.
+Thresholds chosen on the development claims did not transfer to MedAESQA. Exploratory comparisons are not adjusted for multiplicity unless stated.
 
 ## Study design
 
 | Item | Detail |
 |---|---|
-| Source | MedQuAD (Cancer.gov, NIDDK, NHLBI), 100 test questions plus 12 for development |
-| Reference | Two blinded reviewers and one adjudicator, atomic-claim labels |
+| Source | MedQuAD (Cancer.gov, NIDDK, NHLBI): 100 test questions, 12 development |
+| Reference standard | Two blinded reviewers and an adjudicator, atomic-claim labels |
 | Set A | Answers generated by the two models, 180 scored claims |
-| Set B | 100 controlled pairs, one supported paraphrase and one minimally edited claim, 200 claims |
+| Set B | Controlled pairs (one supported paraphrase, one minimally edited claim), 200 test claims |
 | Judges | Meta-Llama-3-8B-Instruct and Qwen2.5-7B-Instruct, Q4_K_M GGUF, llama-cpp-python 0.3.38 |
 | Conditions | 3 prompts x 3 seeds (17, 29, 43), temperature 0.3, plus a greedy arm |
 | Calls | 6,840 sampled and 2,280 greedy, all valid |
 | Statistics | Paired question-level stratified bootstrap, B = 2000 |
-| Protocol | Frozen 2026-11-26, Amendments 1 to 6 in `notes/` |
+| Protocol | Frozen 2026-11-26; Amendments 1 to 6 and post-freeze additions in `notes/` |
 
-## Added at revision (branch `revision-r1`)
-
-Post hoc, exploratory analyses requested in peer review. They are not part of the frozen protocol; see `notes/amendments_post_freeze.md`.
-
-| Files | Content |
-|---|---|
-| `code/run_revision.py`, `run_revision_h200.sh`, `data/runs_revision/` | Additional judge formulations on Set B |
-| `code/analysis_revision*.py`, `data/results_revision*.json`, `figs_r1/` | Their analysis and the ROC figure |
-| `code/analysis_matched.py`, `data/results_matched.json` | Judges and NLI verifiers at matched specificity |
-| `notes/medaesqa_plan.md`, `code/build_medaesqa_items.py`, `data/medaesqa/items.csv` | External medical check: plan and sample |
-| `code/run_medaesqa.py`, `run_medaesqa.sh`, `data/runs_medaesqa/` | MedAESQA judge runs |
-| `code/analysis_medaesqa.py`, `data/results_medaesqa.json` | MedAESQA results |
-
-## Repository layout
+## Repository map
 
 ```text
-code/                 pipeline, prompts, parser, runner, analysis, figure and manuscript-fill scripts
+code/            pipeline, prompts, parser, runners, analyses, figure scripts
 data/
-  items.csv           question, passage and claim records (no labels)
-  labels/gold.csv     frozen adjudicated labels (reviewer identities not released)
-  runs/               raw judge outputs and run manifests
-  results.json        primary analysis output
-  results_extra.json  exploratory analysis output
-  FREEZE.json         SHA-256 of every frozen file
-  items_excluded17.csv, runs_excl17/, results_exclusion.json
-                      sensitivity analysis on the 17 refusal-type Set A claims excluded at the gold stage
-  claims/, corpus/, setA/   segmented claims, selected questions and passages, generated answers
-  labels/             gold labels, reviewer ratings (blind IDs) and adjudication
-docs/                 annotation guide
-notes/                protocol freeze record and amendments
-h200_package/         optional GPU run package (not used for the reported results)
+  items.csv      question, passage and claim records (no labels)
+  labels/        adjudicated gold labels and reviewer ratings (blind IDs)
+  claims/ corpus/ setA/          segmented claims, passages, generated answers
+  runs*/         raw judge outputs and run manifests
+  ragtruth/ medaesqa/            external benchmark samples
+  results*.json  analysis outputs
+  FREEZE.json    SHA-256 of every frozen file
+notes/           protocol, amendments, analysis plans, annotation log
+docs/            annotation guide
+figs_r1/         ROC figure
+h200_package/    optional GPU package (not used for the reported results)
 ```
 
-Source text is included only where source and repository terms permit. Otherwise identifiers and hashes are provided so the text can be recovered from MedQuAD.
+| Analysis | Script | Output |
+|---|---|---|
+| Primary | `analysis.py`, `analysis_extra.py` | `results.json`, `results_extra.json` |
+| Excluded refusal-type claims | `analysis_exclusion.py` | `results_exclusion.json` |
+| NLI verifiers | `nli_baseline.py`, `nli_baseline_second.py` | `results_nli*.json` |
+| Larger judges | `analysis_scale.py` | `results_scale.json` |
+| RAGTruth | `analysis_ragtruth.py`, `analysis_ragtruth_2.py` | `results_ragtruth*.json` |
+| Post hoc (stored verdicts) | `analysis_posthoc*.py`, `analysis_consistency*.py`, `analysis_clustered.py`, `analysis_review2.py`, `analysis_flag.py` | matching `results_*.json` |
+| Matched specificity | `analysis_matched.py` | `results_matched.json` |
+| Added formulations | `run_revision.py`, `analysis_revision*.py` | `runs_revision/`, `results_revision*.json` |
+| MedAESQA | `build_medaesqa_items.py`, `run_medaesqa.py`, `analysis_medaesqa.py` | `runs_medaesqa/`, `results_medaesqa.json` |
 
 ## Reproduce
 
+### 1. Setup
+
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
-CMAKE_ARGS="-DGGML_METAL=on" pip install llama-cpp-python==0.3.38   # Apple silicon; use a CUDA build elsewhere
+CMAKE_ARGS="-DGGML_METAL=on" pip install llama-cpp-python==0.3.38   # Apple silicon; use a CUDA or Vulkan build elsewhere
 pip install -r code/requirements.txt
-
-# checks
 python code/test_keys.py
 python -I code/analysis.py --selftest
+```
 
-# place the GGUF files in data/models/ and verify against data/models/MODEL_SHA256.txt
+Place the GGUF files in `data/models/` and check them against `data/models/MODEL_SHA256.txt`.
+
+### 2. Primary study
+
+```bash
 ./run_pilot_and_full.sh full
-
-# analysis
 python code/analysis.py --gold data/labels/gold.csv \
   --runs data/runs/sampled_all.jsonl --greedy data/runs/greedy_all.jsonl \
   --out data/results.json
 python code/analysis_extra.py --gold data/labels/gold.csv \
   --runs data/runs/sampled_all.jsonl --greedy data/runs/greedy_all.jsonl \
   --items data/items.csv --out data/results_extra.json --misses data/misses.csv
-
-# sensitivity analysis: restore the 17 excluded claims (run on the Mac, needs the GGUF files)
 ./run_exclusion_sensitivity.sh
 python code/analysis_exclusion.py data
 ```
 
-Model file hashes: Llama `8ba9baf3...`, Qwen `dfce12e3...` (full values in the run manifests). Runs use fixed seeds, but other hardware or builds can change individual outputs.
-
-## Additional analyses (exploratory, added after the primary analysis)
-
-**NLI verifier baseline.** A public passage-to-claim NLI cross-encoder (DeBERTa-v3-large, revision pinned in the output) scored the same frozen claims. The threshold was fixed on the 44 labelled development claims only.
+### 3. Added judge formulations
 
 ```bash
-pip install torch transformers sentencepiece protobuf scipy   # separate venv; CPU or MPS/CUDA
+./run_revision_h200.sh pilot      # 3 claims per judge (script expects ~/venvs/medllm)
+./run_revision_h200.sh            # resumable
+python code/analysis_revision.py
+python code/analysis_revision_extra.py
+python code/analysis_revision_review2.py
+```
+
+### 4. MedAESQA
+
+Sampling and label mapping were fixed before the run (`notes/medaesqa_plan.md`). The committed sample is `data/medaesqa/items.csv`. To rebuild it, download `medaesqa_v1.json` (CC0) from [OSF](https://doi.org/10.17605/OSF.IO/YDBZQ):
+
+```bash
+python code/build_medaesqa_items.py path/to/medaesqa_v1.json
+./run_medaesqa.sh pilot
+./run_medaesqa.sh                 # fetches abstracts, then runs both judges
+python code/analysis_medaesqa.py
+```
+
+### 5. NLI verifiers, larger judges and RAGTruth
+
+```bash
+pip install torch transformers sentencepiece protobuf scipy      # separate environment
 python code/nli_baseline.py --out data/results_nli.json
+
+./setup_h200.sh && ./get_models_scale.sh                          # about 110 GB
+./run_scale_h200.sh pilot && ./run_scale_h200.sh
+
+./setup_nli_env.sh
+./run_phase2_h200.sh nli && ./run_phase2_h200.sh judges && ./run_phase2_h200.sh analyse
 ```
 
-**Scale ablation on one H200.** Larger judges (Llama 3 70B, Qwen2.5 72B and 32B, Q4_K_M) on the same items, prompts, seeds and parser. The analysis was specified before the run in `notes/scale_ablation_plan.md`.
+RAGTruth comes from <https://github.com/ParticleMedia/RAGTruth>; the commit used is in `data/ragtruth/ragtruth_commit.txt`.
 
-```bash
-./setup_h200.sh                 # once: CUDA build of llama-cpp-python 0.3.38 (needs nvcc)
-./get_models_scale.sh           # ~110 GB download, pinned revisions, writes data/models/MODEL_SHA256_scale.txt
-./run_scale_h200.sh pilot       # 5 claims per judge: timing and label sanity check
-nohup ./run_scale_h200.sh > logs/scale_all.log 2>&1 &   # full run, resumable; expect 10,260 sampled and 3,420 greedy rows
-```
+Seeds are fixed, but a different machine or build can change individual outputs. The added runs used AMD Vulkan instead of Apple Metal; under the original formulation they reproduced 200/200 (Llama) and 199/200 (Qwen) greedy verdicts.
 
-The script ends by running `code/analysis_scale.py`, which writes `data/results_scale.json`. Run it again on its own with `--pairs llama3_70b:llama3_8b,qwen25_72b:qwen25_7b,qwen25_32b:qwen25_7b`.
+## Scope and limitations
 
-## Notes on scope and honesty
+- Set B was written by one person, so its edits may not resemble naturally occurring errors.
+- MedAESQA uses abstracts rather than patient-education text, its sentences often combine several assertions, and annotator agreement was low for some classes.
+- One post-freeze audit observation (claim `A-NIDDK-0000162-3-02`) is reported in the paper; frozen labels were not changed.
 
-- `nli_baseline.py` and `analysis_scale.py` are exploratory and were added after the primary analysis.
-- `analysis_extra.py` (error-type, miss-overlap and per-generator analyses) was written after the primary analysis and is exploratory.
-- One post-freeze audit observation (claim `A-NIDDK-0000162-3-02`) is reported in the paper. Frozen labels were not changed.
-- Set B was built by one member of the study team, so its edits may not match naturally occurring errors.
+## Licence and citation
 
-## License and citation
-
-Code: MIT. Annotations and derived data: CC BY 4.0. MedQuAD text keeps its original terms.
-Citation details will be added after peer review.
-
-## Phase 2 (external benchmark and second NLI baseline; exploratory, specified before the run in `notes/phase2_plan.md`)
-
-```bash
-./setup_nli_env.sh                  # once: ~/venv_nli with torch + transformers
-./run_phase2_h200.sh nli            # second NLI verifier on MedQuAD Set B (data/results_nli_second.json) and both verifiers on RAGTruth
-./run_phase2_h200.sh pilot          # 5 RAGTruth claims through Qwen2.5 7B: timing and parse check
-nohup ./run_phase2_h200.sh judges > logs/phase2_judges.log 2>&1 &   # 5 judges on RAGTruth; resumable
-./run_phase2_h200.sh analyse        # writes data/results_ragtruth.json
-```
-Needs the GGUF files from `get_models.sh` and `get_models_scale.sh`. RAGTruth is cloned from https://github.com/ParticleMedia/RAGTruth into `data/external/` (not committed; the commit hash is stored in `data/ragtruth/ragtruth_commit.txt`).
+Code: MIT. Annotations and derived data: CC BY 4.0. Source texts and external datasets (MedQuAD, RAGTruth, MedAESQA, PubMed abstracts) keep their own terms. Citation details will be added after peer review.
