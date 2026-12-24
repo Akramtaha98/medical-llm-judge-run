@@ -37,7 +37,7 @@ Supplementary Table~S1 lists the""")
 
 # --- back matter ---------------------------------------------------------
 rep(r"\tbd[: contributions of each author in CRediT roles; blinded in the review copy].",
-    r"""\ifblind Author contributions are provided on the title page and are withheld from the review copy.\else Ahmed Mazin Jalal: Data curation (construction of Set B), Writing -- review and editing. Mohammed Abdulsalam Abbood: Methodology, Supervision, Writing -- review and editing. Akram Taha Zeyad: Conceptualization, Methodology, Software, Formal analysis, Validation, Investigation, Data curation, Visualization, Project administration, Writing -- original draft.\fi""")
+    r"""\ifblind Author contributions are provided on the title page and are withheld from the review copy.\else Ahmed Mazin Jalal: Data curation (construction of Set B), Writing -- review and editing. Akram Taha Zeyad: Conceptualization, Methodology, Software, Formal analysis, Validation, Investigation, Data curation, Visualization, Project administration, Writing -- original draft.\fi""")
 rep(r"\tbd[: declaration].", "The authors declare no competing interests.")
 rep(r"\tbd[: funding sources, including any scholarship or compute support; or a statement that none was received].",
     "No specific funding was received for this work.")

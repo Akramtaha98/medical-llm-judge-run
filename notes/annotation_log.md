@@ -99,3 +99,5 @@ The earlier correction and its addendum withdrew credit for Set B construction. 
 ## Set B attribution correction
 
 **24 December 2026.** The corresponding author confirmed that the earlier contributor name was entered in error and that **Ahmed Mazin Jalal** constructed Set B. This restores the credit in the original submission. The November entries above now use role descriptions where the incorrect name appeared. The task dates, review rounds, data, labels and results are unchanged.
+
+**25 December 2026.** Earlier entries named other people for the Set B edits. The corresponding author states that this was a mistake and that Ahmed Mazin Jalal wrote and analysed the edits. Labels and results are unchanged. Earlier versions remain in the Git history.
