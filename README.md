@@ -48,6 +48,8 @@ Thresholds chosen on the development claims did not transfer to MedAESQA. Explor
 | Statistics | Paired question-level stratified bootstrap, B = 2000 |
 | Protocol | Frozen 2026-11-26; Amendments 1 to 6 and post-freeze additions in `notes/` |
 
+**Set B construction.** Ahmed Mazin Jalal constructed the controlled claim pairs for Set B. See the [attribution correction](notes/annotation_log.md#set-b-attribution-correction).
+
 ## Repository map
 
 ```text

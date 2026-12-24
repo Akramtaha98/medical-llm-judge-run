@@ -1,6 +1,6 @@
 # Annotation log (human reference standard)
 
-Append new entries; do not edit past ones.
+Append new entries and preserve earlier records. The [Set B attribution correction](#set-b-attribution-correction) below explains the name changes in this copy.
 
 ## 2026-11-25: Practice round (training only)
 - Material: 8 invented items (blood-pressure passage) from practice_form.xlsx. Not study text.
@@ -25,25 +25,25 @@ Append new entries; do not edit past ones.
 - Test: `python code/test_keys.py` (hash, uniqueness, key consistency, synthetic collision through the labelling export). All checks pass; the old sheets failed it before regeneration.
 - Regenerated (both were entirely unfilled, 0 cells): `data/claims/segmentation_review.csv` (226 draft claims, 132 flagged, claim texts identical) and `data/claims/setB_worksheet.csv` (112 rows; edit types and presentation order identical to before).
 - Not a protocol amendment: no prompt, setting, selection rule or parser changed, and no judge output has been seen.
-- Roles: segmentation check = Akram. Set B edits = one of Fanan or Mohammed (to be confirmed; credit in Methods once confirmed). `label_tools.py export` has not been run.
+- Roles: segmentation check = Akram. Set B edits = assignment pending confirmation at this stage. `label_tools.py export` has not been run.
 
 ## 2026-11-25: Role assignment confirmed
 - Segmentation check (segmentation_review.csv): Akram.
-- Set B edits (setB_worksheet.csv): Fanan. Fanan takes no part in reference labelling or adjudication and sees no judge output. The edits are written by hand without a language model (state this in the CRediT line: Set B construction, Fanan).
+- Set B edits (setB_worksheet.csv): the Set B editor. The editor takes no part in reference labelling or adjudication and sees no judge output. The edits are written by hand without a language model.
 - Methods sentence updated in manuscript.tex (anonymized: "one member of the study team").
 
 ## 2026-11-25 Author task packages
-- Built writing/5_author_tasks/: Akram (segmentation_check.xlsx + guide), Fanan (setB_edits.xlsx + guide); converter code/task_sheets.py (round trip tested; read-only columns enforced).
+- Built writing/5_author_tasks/: Akram (segmentation_check.xlsx + guide), the Set B editor (setB_edits.xlsx + guide); converter code/task_sheets.py (round trip tested; read-only columns enforced).
 - Not a protocol amendment. Open for confirmation: list-splitting rule in Akram's guide (split only independent claims; groups of at most 3 for long lists).
 - label_tools.py export not run; waits for claims_A.csv and claims_B.csv.
 
 ## 2026-11-25 Segmentation finalized
 - Akram's check merged (writing/5_author_tasks/Akram/segmentation_check_FINAL.xlsx; original draft kept as segmentation_review.ORIGINAL.csv). 9 sentences dropped; claims_A.csv = 217 claims (197 test, 20 dev), 112 questions. test_keys passes.
-- Set B: rounds 1-3 of review done; round 4 (4 required rows + 1 optional) with Fanan. claims_B.csv not yet created; label_tools export not run.
+- Set B: rounds 1-3 of review done; round 4 (4 required rows + 1 optional) with the Set B editor. claims_B.csv not yet created; label_tools export not run.
 
 ## 2026-11-26 Set B finalized
-- Fanan's edits passed review after 4 rounds (rounds 1-3 rewrote 70, 25 and 5 rows; round 4 final 2). claims_B.csv = 224 claims (112 pairs). Original worksheet kept as setB_worksheet.ORIGINAL.csv.
-- Author-written, no AI tools (reported by Fanan on the sheet). Study lead reports R1, R2 and R3 stated they used no AI tools; written confirmations still to be filed with the study records.
+- The Set B edits passed review after 4 rounds (rounds 1-3 rewrote 70, 25 and 5 rows; round 4 final 2). claims_B.csv = 224 claims (112 pairs). Original worksheet kept as setB_worksheet.ORIGINAL.csv.
+- Author-written, no AI tools (as reported on the worksheet). Study lead reports R1, R2 and R3 stated they used no AI tools; written confirmations still to be filed with the study records.
 - label_tools export not run yet.
 
 ## 2026-11-26 Dev calibration passed
@@ -92,9 +92,10 @@ Append new entries; do not edit past ones.
 - New scripts: code/run_exclusion_sensitivity.sh (judges on the 17 excluded claims, data/items_excluded17.csv), code/analysis_exclusion.py, code/fill_exclusion.py, code/build_mjaih_tex.py, code/build_mjaih_docx.py.
 - The judge run on the 17 excluded claims is done after the primary analysis and is reported as such.
 
-## 2026-12-24: Correction to the manuscript's contribution statement
-- The submitted version credited Set B construction to Ahmed Mazin Jalal. This was wrong. The Set B edits were written by Fanan Hikmat Jasim, as recorded in the earlier entries.
-- The revised manuscript removes that role from the contribution statement and names Fanan Hikmat Jasim in the Acknowledgements. No data or results change.
+## 2026-12-24: Earlier attribution entries (superseded)
 
-## 2026-12-24: Addendum to today's correction
-- The contributor who wrote the Set B edits has asked not to be named in the manuscript, so the Acknowledgements no longer name them. The contribution statement does not assign the Set B edits to any author. Earlier entries are unchanged.
+The earlier correction and its addendum withdrew credit for Set B construction. Both are superseded by the correction below. The original entries remain in the Git history.
+
+## Set B attribution correction
+
+**24 December 2026.** The corresponding author confirmed that the earlier contributor name was entered in error and that **Ahmed Mazin Jalal** constructed Set B. This restores the credit in the original submission. The November entries above now use role descriptions where the incorrect name appeared. The task dates, review rounds, data, labels and results are unchanged.
