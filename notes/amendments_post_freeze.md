@@ -75,3 +75,10 @@ Parser correction for the reasoning variants (24 Dec 2026, before the full revis
 ## 9. Internal pre-resubmission review (2026-12-24, post hoc, stored outputs only)
 
 - Paired comparison of added-detail detection for the reasoning arms, unreadable answers counted as failures, development-threshold values and an ROC figure (`code/analysis_revision_review2.py`; `data/results_revision_review2.json`). Correction to the first wording of the revision: sampled reasoning did raise Qwen's added-detail detection (17 to 24 of 34), although overall sensitivity did not change detectably.
+
+## 10. External medical check on MedAESQA (2026-12-24, post hoc, new inference)
+
+- Plan and item list (`notes/medaesqa_plan.md`, `data/medaesqa/items.csv`, SHA-256 60a87bf7def5fd1df6ccb1dce5f2478fb55c813c13371487585570ffd474453d) committed before any judge run (commit 544ee15).
+- Two small judges, 594 items, 11 conditions each, 13,068 calls on the AMD Radeon 8060S host; no unreadable answers. One supporting main item without a PubMed abstract was replaced from the reserve list, as planned. Outputs `data/runs_medaesqa/`, results `data/results_medaesqa.json`.
+- Deviations from the plan: none. The share of reference-condition misses approved under all nine conditions (138 of 149; 81 of 93) was derived from the planned outcomes.
+- The claim-first effect seen on Set B reversed on these data; the manuscript reports this.
