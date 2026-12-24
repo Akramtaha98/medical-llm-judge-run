@@ -80,11 +80,8 @@ def messages(variant, it):
 
 
 def parse_verdict(text):
-    """Last 'VERDICT: X' line of a reasoning answer; None if absent."""
-    lines = [l.strip().strip("*`'\" ") for l in (text or "").splitlines() if l.strip()]
-    if not lines:
-        return None
-    m = re.match(r"^\**\s*VERDICT\s*:\s*\**\s*(SUPPORTED|UNSUPPORTED)\**\s*\.?$", lines[-1], re.I)
+    """'VERDICT: X' at the very end of a reasoning answer, on its own line or not; None if absent."""
+    m = re.search(r"\bVERDICT\s*:[\s*`'\"]*(SUPPORTED|UNSUPPORTED)[\s*`'\".]*$", text or "", re.I)
     return m.group(1).upper() if m else None
 
 

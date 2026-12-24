@@ -1,0 +1,272 @@
+{
+  "bootstrap": 2000,
+  "seed": 20261223,
+  "set_B": {
+    "n": 200,
+    "n_unsupported": 102,
+    "verifiers": {
+      "deberta": {
+        "auroc": 0.8488395358143258,
+        "auroc_ci": [
+          0.80012,
+          0.896096
+        ],
+        "vs_judges": {
+          "llama3_8b": {
+            "judge_sensitivity": 0.5882352941176471,
+            "judge_specificity": 0.9897959183673469,
+            "judge_k": 60,
+            "nli_sensitivity_at_judge_specificity": 0.13725490196078433,
+            "difference": 0.45098039215686275,
+            "difference_ci": [
+              0.300971,
+              0.558824
+            ]
+          },
+          "qwen25_7b": {
+            "judge_sensitivity": 0.7647058823529411,
+            "judge_specificity": 1.0,
+            "judge_k": 78,
+            "nli_sensitivity_at_judge_specificity": 0.13725490196078433,
+            "difference": 0.6274509803921569,
+            "difference_ci": [
+              0.519608,
+              0.72549
+            ]
+          },
+          "llama3_70b": {
+            "judge_sensitivity": 0.803921568627451,
+            "judge_specificity": 1.0,
+            "judge_k": 82,
+            "nli_sensitivity_at_judge_specificity": 0.13725490196078433,
+            "difference": 0.6666666666666667,
+            "difference_ci": [
+              0.559971,
+              0.764706
+            ]
+          },
+          "qwen25_32b": {
+            "judge_sensitivity": 0.7745098039215687,
+            "judge_specificity": 1.0,
+            "judge_k": 79,
+            "nli_sensitivity_at_judge_specificity": 0.13725490196078433,
+            "difference": 0.6372549019607843,
+            "difference_ci": [
+              0.538462,
+              0.73
+            ]
+          },
+          "qwen25_72b": {
+            "judge_sensitivity": 0.7843137254901961,
+            "judge_specificity": 1.0,
+            "judge_k": 80,
+            "nli_sensitivity_at_judge_specificity": 0.13725490196078433,
+            "difference": 0.6470588235294117,
+            "difference_ci": [
+              0.544554,
+              0.74
+            ]
+          }
+        }
+      },
+      "bart": {
+        "auroc": 0.8637454981992798,
+        "auroc_ci": [
+          0.821833,
+          0.906368
+        ],
+        "vs_judges": {
+          "llama3_8b": {
+            "judge_sensitivity": 0.5882352941176471,
+            "judge_specificity": 0.9897959183673469,
+            "judge_k": 60,
+            "nli_sensitivity_at_judge_specificity": 0.5,
+            "difference": 0.08823529411764708,
+            "difference_ci": [
+              -0.088235,
+              0.352941
+            ]
+          },
+          "qwen25_7b": {
+            "judge_sensitivity": 0.7647058823529411,
+            "judge_specificity": 1.0,
+            "judge_k": 78,
+            "nli_sensitivity_at_judge_specificity": 0.30392156862745096,
+            "difference": 0.46078431372549017,
+            "difference_ci": [
+              0.158377,
+              0.554455
+            ]
+          },
+          "llama3_70b": {
+            "judge_sensitivity": 0.803921568627451,
+            "judge_specificity": 1.0,
+            "judge_k": 82,
+            "nli_sensitivity_at_judge_specificity": 0.30392156862745096,
+            "difference": 0.5,
+            "difference_ci": [
+              0.19225,
+              0.584158
+            ]
+          },
+          "qwen25_32b": {
+            "judge_sensitivity": 0.7745098039215687,
+            "judge_specificity": 1.0,
+            "judge_k": 79,
+            "nli_sensitivity_at_judge_specificity": 0.30392156862745096,
+            "difference": 0.4705882352941177,
+            "difference_ci": [
+              0.171351,
+              0.560048
+            ]
+          },
+          "qwen25_72b": {
+            "judge_sensitivity": 0.7843137254901961,
+            "judge_specificity": 1.0,
+            "judge_k": 80,
+            "nli_sensitivity_at_judge_specificity": 0.30392156862745096,
+            "difference": 0.4803921568627451,
+            "difference_ci": [
+              0.180952,
+              0.576923
+            ]
+          }
+        }
+      }
+    }
+  },
+  "ragtruth": {
+    "n": 578,
+    "n_unsupported": 289,
+    "verifiers": {
+      "deberta": {
+        "auroc": 0.8324972162689623,
+        "auroc_ci": [
+          0.793331,
+          0.864255
+        ],
+        "vs_judges": {
+          "llama3_8b": {
+            "judge_sensitivity": 0.6332179930795848,
+            "judge_specificity": 0.8166089965397924,
+            "judge_k": 183,
+            "nli_sensitivity_at_judge_specificity": 0.7162629757785468,
+            "difference": -0.08304498269896199,
+            "difference_ci": [
+              -0.199206,
+              0.084451
+            ]
+          },
+          "qwen25_7b": {
+            "judge_sensitivity": 0.8442906574394463,
+            "judge_specificity": 0.657439446366782,
+            "judge_k": 244,
+            "nli_sensitivity_at_judge_specificity": 0.8512110726643599,
+            "difference": -0.006920415224913601,
+            "difference_ci": [
+              -0.080182,
+              0.064518
+            ]
+          },
+          "llama3_70b": {
+            "judge_sensitivity": 0.8131487889273357,
+            "judge_specificity": 0.7716262975778547,
+            "judge_k": 235,
+            "nli_sensitivity_at_judge_specificity": 0.7647058823529411,
+            "difference": 0.04844290657439454,
+            "difference_ci": [
+              -0.050197,
+              0.154656
+            ]
+          },
+          "qwen25_32b": {
+            "judge_sensitivity": 0.7750865051903114,
+            "judge_specificity": 0.8269896193771626,
+            "judge_k": 224,
+            "nli_sensitivity_at_judge_specificity": 0.6955017301038062,
+            "difference": 0.07958477508650519,
+            "difference_ci": [
+              -0.033682,
+              0.236509
+            ]
+          },
+          "qwen25_72b": {
+            "judge_sensitivity": 0.7439446366782007,
+            "judge_specificity": 0.740484429065744,
+            "judge_k": 215,
+            "nli_sensitivity_at_judge_specificity": 0.8062283737024222,
+            "difference": -0.06228373702422152,
+            "difference_ci": [
+              -0.138896,
+              0.034247
+            ]
+          }
+        }
+      },
+      "bart": {
+        "auroc": 0.8373103770309264,
+        "auroc_ci": [
+          0.798069,
+          0.869601
+        ],
+        "vs_judges": {
+          "llama3_8b": {
+            "judge_sensitivity": 0.6332179930795848,
+            "judge_specificity": 0.8166089965397924,
+            "judge_k": 183,
+            "nli_sensitivity_at_judge_specificity": 0.6920415224913495,
+            "difference": -0.05882352941176472,
+            "difference_ci": [
+              -0.225491,
+              0.078433
+            ]
+          },
+          "qwen25_7b": {
+            "judge_sensitivity": 0.8442906574394463,
+            "judge_specificity": 0.657439446366782,
+            "judge_k": 244,
+            "nli_sensitivity_at_judge_specificity": 0.8719723183391004,
+            "difference": -0.02768166089965407,
+            "difference_ci": [
+              -0.097561,
+              0.028303
+            ]
+          },
+          "llama3_70b": {
+            "judge_sensitivity": 0.8131487889273357,
+            "judge_specificity": 0.7716262975778547,
+            "judge_k": 235,
+            "nli_sensitivity_at_judge_specificity": 0.8096885813148789,
+            "difference": 0.0034602076124568004,
+            "difference_ci": [
+              -0.069743,
+              0.183776
+            ]
+          },
+          "qwen25_32b": {
+            "judge_sensitivity": 0.7750865051903114,
+            "judge_specificity": 0.8269896193771626,
+            "judge_k": 224,
+            "nli_sensitivity_at_judge_specificity": 0.671280276816609,
+            "difference": 0.10380622837370246,
+            "difference_ci": [
+              -0.059703,
+              0.227173
+            ]
+          },
+          "qwen25_72b": {
+            "judge_sensitivity": 0.7439446366782007,
+            "judge_specificity": 0.740484429065744,
+            "judge_k": 215,
+            "nli_sensitivity_at_judge_specificity": 0.8339100346020761,
+            "difference": -0.08996539792387548,
+            "difference_ci": [
+              -0.162176,
+              0.032895
+            ]
+          }
+        }
+      }
+    }
+  }
+}

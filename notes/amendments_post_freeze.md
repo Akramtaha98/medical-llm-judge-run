@@ -60,4 +60,18 @@ Correction (2026-12-15): in `results_clustered.json`, the specificity rows of th
 ## 7. Peer-review revision (2026-12-23, post hoc)
 
 - Disagreement as a binary error flag (`code/analysis_flag.py`, `data/results_flag.json`); stored verdicts only, no model run.
-- Planned, not yet run: additional judge formulations with label log-probabilities (`code/run_revision.py`, `run_revision_h200.sh`) and their analysis (`code/analysis_revision.py`, fixed before any output of these runs existed). Frozen files are imported, not edited. Thresholds for the new judge scores are set on the 44 development claims.
+- Judges and NLI verifiers at matched specificity, with verifier AUROC (`code/analysis_matched.py`, `data/results_matched.json`); stored outputs only, linear interpolation on the verifier ROC curve, question-level bootstrap.
+- Claims narrowed to the tested variation (title, abstract, limitations).
+- Scripts for additional judge formulations with label log-probabilities (`code/run_revision.py`, `code/analysis_revision.py`) were written on 23 December and executed on 24 December (section 8).
+
+## 8. Additional judge formulations (2026-12-24, post hoc, new inference)
+
+- Two small judges on Set B (200 claims) and the 44 development claims: alternative system prompt, checklist prompt, claim-first order, two examples, reasoning before the label (greedy and T=0.3), label only at T=0.7 and 1.0, and label log-probabilities. Scripts `code/run_revision.py`, `code/analysis_revision.py`, `code/analysis_revision_extra.py`; outputs `data/runs_revision/`, `data/results_revision.json`, `data/results_revision_extra.json`.
+- Hardware and backend differ from the original runs: AMD Radeon 8060S, Vulkan, llama-cpp-python 0.3.38, same model files. Base-condition verdicts matched the original greedy P1 run for 200/200 (Llama) and 199/200 (Qwen) claims.
+- Invalid outputs were kept: Llama 32 of 800 reasoning calls and 30 label calls; Qwen none.
+
+Parser correction for the reasoning variants (24 Dec 2026, before the full revision run). The pilot (3 claims per judge) showed that Qwen2.5 7B can write 'VERDICT: X' at the end of its last reasoning sentence, not on a separate line, so code/run_revision.py parsed it as invalid. parse_verdict now accepts a verdict at the very end of the answer with or without a line break. Prompts, sampling settings and the frozen label parser are unchanged; raw outputs are stored for every call.
+
+## 9. Internal pre-resubmission review (2026-12-24, post hoc, stored outputs only)
+
+- Paired comparison of added-detail detection for the reasoning arms, unreadable answers counted as failures, development-threshold values and an ROC figure (`code/analysis_revision_review2.py`; `data/results_revision_review2.json`). Correction to the first wording of the revision: sampled reasoning did raise Qwen's added-detail detection (17 to 24 of 34), although overall sensitivity did not change detectably.

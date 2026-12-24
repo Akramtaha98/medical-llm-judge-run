@@ -1,0 +1,9 @@
+{
+  "judge_id": "qwen25_7b",
+  "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "sha256_first_shard": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+  "llama_cpp_python": "0.3.38",
+  "n_ctx": 4096,
+  "script_sha256": "a7a05d5d73dcca91759a632567055af08fa2b52ef02f707f44f562cf9fa00d2d",
+  "started": "2026-12-24T12:13:04"
+}

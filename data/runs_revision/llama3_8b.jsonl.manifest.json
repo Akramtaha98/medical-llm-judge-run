@@ -1,0 +1,9 @@
+{
+  "judge_id": "llama3_8b",
+  "model": "Meta-Llama-3-8B-Instruct-Q4_K_M.gguf",
+  "sha256_first_shard": "8ba9baf3a7345f705a11878397500fb25174034f0fd784e83aa4a96aaa47735f",
+  "llama_cpp_python": "0.3.38",
+  "n_ctx": 4096,
+  "script_sha256": "a7a05d5d73dcca91759a632567055af08fa2b52ef02f707f44f562cf9fa00d2d",
+  "started": "2026-12-24T10:51:12"
+}

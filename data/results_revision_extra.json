@@ -1,0 +1,935 @@
+{
+ "n_unsupported_by_type": {
+  "contradiction": 33,
+  "addition": 34,
+  "strengthening": 33
+ },
+ "nli_by_type": {
+  "contradiction": [
+   29,
+   33
+  ],
+  "addition": [
+   23,
+   34
+  ],
+  "strengthening": [
+   28,
+   33
+  ]
+ },
+ "judges": {
+  "llama3_8b": {
+   "base": {
+    "by_type": {
+     "contradiction": [
+      32,
+      33
+     ],
+     "addition": [
+      4,
+      34
+     ],
+     "strengthening": [
+      24,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 0.9953617810760668,
+     "addition": 0.8163265306122449,
+     "strengthening": 0.961038961038961
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       32,
+       33
+      ],
+      "addition": [
+       11,
+       34
+      ],
+      "strengthening": [
+       28,
+       33
+      ]
+     },
+     "sensitivity": 0.696078431372549,
+     "sensitivity_ci": [
+      0.6095238095238096,
+      0.7821782178217822
+     ],
+     "specificity": 0.9693877551020408,
+     "specificity_ci": [
+      0.93,
+      1.0
+     ],
+     "k_unsup": [
+      71,
+      102
+     ],
+     "k_sup": [
+      95,
+      98
+     ],
+     "sens_diff_from_base_label": 0.10784313725490191,
+     "sens_diff_from_base_label_ci": [
+      0.04950495049504955,
+      0.16831683168316836
+     ]
+    },
+    "sens_diff_from_base": 0.0,
+    "sens_diff_ci": [
+     0.0,
+     0.0
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "claim_first": {
+    "by_type": {
+     "contradiction": [
+      22,
+      33
+     ],
+     "addition": [
+      5,
+      34
+     ],
+     "strengthening": [
+      19,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 0.8886827458256029,
+     "addition": 0.5597238895558223,
+     "strengthening": 0.8698206555349413
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       29,
+       33
+      ],
+      "addition": [
+       8,
+       34
+      ],
+      "strengthening": [
+       28,
+       33
+      ]
+     },
+     "sensitivity": 0.6470588235294118,
+     "sensitivity_ci": [
+      0.5588235294117647,
+      0.7333333333333333
+     ],
+     "specificity": 0.7346938775510204,
+     "specificity_ci": [
+      0.6464646464646465,
+      0.8181818181818182
+     ],
+     "k_unsup": [
+      66,
+      102
+     ],
+     "k_sup": [
+      72,
+      98
+     ],
+     "sens_diff_from_base_label": 0.05882352941176472,
+     "sens_diff_from_base_label_ci": [
+      -0.029133352370074226,
+      0.1456310679611651
+     ]
+    },
+    "sens_diff_from_base": -0.13725490196078433,
+    "sens_diff_ci": [
+     -0.22999999999999998,
+     -0.04853202016430176
+    ],
+    "spec_diff_from_base": -0.05102040816326525,
+    "spec_diff_ci": [
+     -0.1000252525252525,
+     -0.010309278350515427
+    ]
+   },
+   "cot_greedy": {
+    "by_type": {
+     "contradiction": [
+      29,
+      32
+     ],
+     "addition": [
+      5,
+      31
+     ],
+     "strengthening": [
+      21,
+      32
+     ]
+    },
+    "sens_diff_from_base": -0.020618556701030966,
+    "sens_diff_ci": [
+     -0.08247422680412375,
+     0.04166666666666663
+    ],
+    "spec_diff_from_base": 0.010526315789473717,
+    "spec_diff_ci": [
+     0.0,
+     0.03226683029453008
+    ]
+   },
+   "cot_s": {
+    "by_type": {
+     "contradiction": [
+      31,
+      33
+     ],
+     "addition": [
+      8,
+      31
+     ],
+     "strengthening": [
+      22,
+      33
+     ]
+    },
+    "sens_diff_from_base": 0.010101010101010055,
+    "sens_diff_ci": [
+     -0.05999999999999994,
+     0.07999999999999996
+    ],
+    "spec_diff_from_base": 0.010204081632653073,
+    "spec_diff_ci": [
+     0.0,
+     0.03125
+    ]
+   },
+   "fewshot": {
+    "by_type": {
+     "contradiction": [
+      30,
+      33
+     ],
+     "addition": [
+      3,
+      34
+     ],
+     "strengthening": [
+      22,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 0.9944341372912802,
+     "addition": 0.9033613445378151,
+     "strengthening": 0.9848484848484849
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       32,
+       33
+      ],
+      "addition": [
+       19,
+       34
+      ],
+      "strengthening": [
+       27,
+       33
+      ]
+     },
+     "sensitivity": 0.7647058823529411,
+     "sensitivity_ci": [
+      0.6796116504854369,
+      0.8431372549019608
+     ],
+     "specificity": 0.9897959183673469,
+     "specificity_ci": [
+      0.96875,
+      1.0
+     ],
+     "k_unsup": [
+      78,
+      102
+     ],
+     "k_sup": [
+      97,
+      98
+     ],
+     "sens_diff_from_base_label": 0.17647058823529405,
+     "sens_diff_from_base_label_ci": [
+      0.09708737864077666,
+      0.26
+     ]
+    },
+    "sens_diff_from_base": -0.0490196078431373,
+    "sens_diff_ci": [
+     -0.1089108910891089,
+     0.009803921568627416
+    ],
+    "spec_diff_from_base": 0.010204081632653073,
+    "spec_diff_ci": [
+     0.0,
+     0.03125
+    ]
+   },
+   "rubric": {
+    "by_type": {
+     "contradiction": [
+      31,
+      33
+     ],
+     "addition": [
+      7,
+      34
+     ],
+     "strengthening": [
+      27,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 0.9944341372912802,
+     "addition": 0.8520408163265306,
+     "strengthening": 0.9904143475572047
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       32,
+       33
+      ],
+      "addition": [
+       11,
+       34
+      ],
+      "strengthening": [
+       30,
+       33
+      ]
+     },
+     "sensitivity": 0.7156862745098039,
+     "sensitivity_ci": [
+      0.6320754716981132,
+      0.7961165048543689
+     ],
+     "specificity": 0.9591836734693877,
+     "specificity_ci": [
+      0.9175257731958762,
+      0.98989898989899
+     ],
+     "k_unsup": [
+      73,
+      102
+     ],
+     "k_sup": [
+      94,
+      98
+     ],
+     "sens_diff_from_base_label": 0.12745098039215685,
+     "sens_diff_from_base_label_ci": [
+      0.06794482823002237,
+      0.196078431372549
+     ]
+    },
+    "sens_diff_from_base": 0.04901960784313719,
+    "sens_diff_ci": [
+     0.0,
+     0.10682229202360548
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sys_alt": {
+    "by_type": {
+     "contradiction": [
+      32,
+      33
+     ],
+     "addition": [
+      6,
+      34
+     ],
+     "strengthening": [
+      24,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 0.9993815708101422,
+     "addition": 0.8910564225690276,
+     "strengthening": 0.987012987012987
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       32,
+       33
+      ],
+      "addition": [
+       14,
+       34
+      ],
+      "strengthening": [
+       30,
+       33
+      ]
+     },
+     "sensitivity": 0.7450980392156863,
+     "sensitivity_ci": [
+      0.6601941747572816,
+      0.8300420792079205
+     ],
+     "specificity": 0.9795918367346939,
+     "specificity_ci": [
+      0.9484536082474226,
+      1.0
+     ],
+     "k_unsup": [
+      76,
+      102
+     ],
+     "k_sup": [
+      96,
+      98
+     ],
+     "sens_diff_from_base_label": 0.1568627450980392,
+     "sens_diff_from_base_label_ci": [
+      0.08823529411764708,
+      0.230787037037037
+     ]
+    },
+    "sens_diff_from_base": 0.019607843137254832,
+    "sens_diff_ci": [
+     -0.02941176470588236,
+     0.06862745098039214
+    ],
+    "spec_diff_from_base": 0.010204081632653073,
+    "spec_diff_ci": [
+     0.0,
+     0.03125
+    ]
+   },
+   "temp07": {
+    "by_type": {
+     "contradiction": [
+      32,
+      33
+     ],
+     "addition": [
+      4,
+      34
+     ],
+     "strengthening": [
+      24,
+      33
+     ]
+    },
+    "sens_diff_from_base": 0.0,
+    "sens_diff_ci": [
+     0.0,
+     0.0
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "temp10": {
+    "by_type": {
+     "contradiction": [
+      32,
+      33
+     ],
+     "addition": [
+      4,
+      34
+     ],
+     "strengthening": [
+      24,
+      33
+     ]
+    },
+    "sens_diff_from_base": 0.0,
+    "sens_diff_ci": [
+     0.0,
+     0.0
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "qwen25_7b": {
+   "base": {
+    "by_type": {
+     "contradiction": [
+      33,
+      33
+     ],
+     "addition": [
+      17,
+      34
+     ],
+     "strengthening": [
+      26,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 1.0,
+     "addition": 0.9570828331332533,
+     "strengthening": 0.9873222016079158
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       33,
+       33
+      ],
+      "addition": [
+       24,
+       34
+      ],
+      "strengthening": [
+       30,
+       33
+      ]
+     },
+     "sensitivity": 0.8627450980392157,
+     "sensitivity_ci": [
+      0.79,
+      0.9223300970873787
+     ],
+     "specificity": 0.9591836734693877,
+     "specificity_ci": [
+      0.9175257731958762,
+      0.99
+     ],
+     "k_unsup": [
+      88,
+      102
+     ],
+     "k_sup": [
+      94,
+      98
+     ],
+     "sens_diff_from_base_label": 0.10784313725490202,
+     "sens_diff_from_base_label_ci": [
+      0.04950495049504955,
+      0.16831683168316824
+     ]
+    },
+    "sens_diff_from_base": 0.0,
+    "sens_diff_ci": [
+     0.0,
+     0.0
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "claim_first": {
+    "by_type": {
+     "contradiction": [
+      26,
+      33
+     ],
+     "addition": [
+      4,
+      34
+     ],
+     "strengthening": [
+      17,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 0.95856524427953,
+     "addition": 0.5903361344537815,
+     "strengthening": 0.9341372912801484
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       31,
+       33
+      ],
+      "addition": [
+       10,
+       34
+      ],
+      "strengthening": [
+       30,
+       33
+      ]
+     },
+     "sensitivity": 0.7058823529411765,
+     "sensitivity_ci": [
+      0.6153465346534653,
+      0.7941176470588235
+     ],
+     "specificity": 0.826530612244898,
+     "specificity_ci": [
+      0.7474747474747475,
+      0.898989898989899
+     ],
+     "k_unsup": [
+      72,
+      102
+     ],
+     "k_sup": [
+      81,
+      98
+     ],
+     "sens_diff_from_base_label": -0.04901960784313719,
+     "sens_diff_from_base_label_ci": [
+      -0.13592233009708732,
+      0.03921568627450989
+     ]
+    },
+    "sens_diff_from_base": -0.29411764705882354,
+    "sens_diff_ci": [
+     -0.3846153846153846,
+     -0.20192307692307693
+    ],
+    "spec_diff_from_base": -0.04081632653061229,
+    "spec_diff_ci": [
+     -0.08247422680412375,
+     -0.010101010101010055
+    ]
+   },
+   "cot_greedy": {
+    "by_type": {
+     "contradiction": [
+      32,
+      33
+     ],
+     "addition": [
+      21,
+      34
+     ],
+     "strengthening": [
+      27,
+      33
+     ]
+    },
+    "sens_diff_from_base": 0.02941176470588236,
+    "sens_diff_ci": [
+     -0.03960396039603964,
+     0.10784313725490191
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "cot_s": {
+    "by_type": {
+     "contradiction": [
+      31,
+      33
+     ],
+     "addition": [
+      24,
+      34
+     ],
+     "strengthening": [
+      27,
+      33
+     ]
+    },
+    "sens_diff_from_base": 0.0490196078431373,
+    "sens_diff_ci": [
+     -0.020000000000000018,
+     0.12
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "fewshot": {
+    "by_type": {
+     "contradiction": [
+      31,
+      33
+     ],
+     "addition": [
+      12,
+      34
+     ],
+     "strengthening": [
+      27,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 0.9953617810760668,
+     "addition": 0.9231692677070829,
+     "strengthening": 0.994743351886209
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       32,
+       33
+      ],
+      "addition": [
+       22,
+       34
+      ],
+      "strengthening": [
+       31,
+       33
+      ]
+     },
+     "sensitivity": 0.8431372549019608,
+     "sensitivity_ci": [
+      0.7692307692307693,
+      0.9100222772277227
+     ],
+     "specificity": 0.9693877551020408,
+     "specificity_ci": [
+      0.9292929292929293,
+      1.0
+     ],
+     "k_unsup": [
+      86,
+      102
+     ],
+     "k_sup": [
+      95,
+      98
+     ],
+     "sens_diff_from_base_label": 0.08823529411764708,
+     "sens_diff_from_base_label_ci": [
+      0.020000000000000018,
+      0.15384615384615385
+     ]
+    },
+    "sens_diff_from_base": -0.06862745098039214,
+    "sens_diff_ci": [
+     -0.13461538461538458,
+     -0.009433962264150941
+    ],
+    "spec_diff_from_base": -0.010204081632653073,
+    "spec_diff_ci": [
+     -0.03125,
+     0.0
+    ]
+   },
+   "rubric": {
+    "by_type": {
+     "contradiction": [
+      33,
+      33
+     ],
+     "addition": [
+      17,
+      34
+     ],
+     "strengthening": [
+      28,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 1.0,
+     "addition": 0.9561824729891957,
+     "strengthening": 0.9950525664811379
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       33,
+       33
+      ],
+      "addition": [
+       22,
+       34
+      ],
+      "strengthening": [
+       31,
+       33
+      ]
+     },
+     "sensitivity": 0.8529411764705882,
+     "sensitivity_ci": [
+      0.7821782178217822,
+      0.9207920792079208
+     ],
+     "specificity": 0.9693877551020408,
+     "specificity_ci": [
+      0.9292929292929293,
+      1.0
+     ],
+     "k_unsup": [
+      87,
+      102
+     ],
+     "k_sup": [
+      95,
+      98
+     ],
+     "sens_diff_from_base_label": 0.0980392156862745,
+     "sens_diff_from_base_label_ci": [
+      0.04807692307692302,
+      0.15841584158415845
+     ]
+    },
+    "sens_diff_from_base": 0.019607843137254943,
+    "sens_diff_ci": [
+     -0.01980198019801982,
+     0.06730769230769229
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "sys_alt": {
+    "by_type": {
+     "contradiction": [
+      32,
+      33
+     ],
+     "addition": [
+      9,
+      34
+     ],
+     "strengthening": [
+      24,
+      33
+     ]
+    },
+    "auroc_by_type": {
+     "contradiction": 0.9993815708101422,
+     "addition": 0.9570828331332533,
+     "strengthening": 0.9901051329622759
+    },
+    "dev_threshold": {
+     "by_type": {
+      "contradiction": [
+       32,
+       33
+      ],
+      "addition": [
+       22,
+       34
+      ],
+      "strengthening": [
+       28,
+       33
+      ]
+     },
+     "sensitivity": 0.8137254901960784,
+     "sensitivity_ci": [
+      0.7352941176470589,
+      0.883495145631068
+     ],
+     "specificity": 0.9897959183673469,
+     "specificity_ci": [
+      0.96875,
+      1.0
+     ],
+     "k_unsup": [
+      83,
+      102
+     ],
+     "k_sup": [
+      97,
+      98
+     ],
+     "sens_diff_from_base_label": 0.05882352941176472,
+     "sens_diff_from_base_label_ci": [
+      0.009708737864077666,
+      0.11538461538461542
+     ]
+    },
+    "sens_diff_from_base": -0.11764705882352944,
+    "sens_diff_ci": [
+     -0.1826923076923077,
+     -0.05940594059405935
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "temp07": {
+    "by_type": {
+     "contradiction": [
+      33,
+      33
+     ],
+     "addition": [
+      17,
+      34
+     ],
+     "strengthening": [
+      26,
+      33
+     ]
+    },
+    "sens_diff_from_base": 0.0,
+    "sens_diff_ci": [
+     0.0,
+     0.0
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "temp10": {
+    "by_type": {
+     "contradiction": [
+      33,
+      33
+     ],
+     "addition": [
+      17,
+      34
+     ],
+     "strengthening": [
+      26,
+      33
+     ]
+    },
+    "sens_diff_from_base": 0.0,
+    "sens_diff_ci": [
+     0.0,
+     0.0
+    ],
+    "spec_diff_from_base": 0.0,
+    "spec_diff_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "llama3_8b": {
+  "thresholds": {
+   "base": -7.124356040263789,
+   "sys_alt": -7.052178937443429,
+   "rubric": -5.2179288304017195,
+   "claim_first": -8.324188763874599,
+   "fewshot": -9.357768558784816
+  },
+  "reasoning": {
+   "cot_greedy": {
+    "addition_base_same_claims": [
+     3,
+     31
+    ],
+    "addition_reasoning": [
+     5,
+     31
+    ],
+    "addition_diff": 0.06451612903225806,
+    "addition_diff_ci": [
+     0.0,
+     0.16129032258064516
+    ],
+    "addition_gained": 2,
+    "addition_lost": 0,
+    "addition_invalid_as_miss": [
+     5,
+     34
+    ],
+    "sens_invalid_as_miss": 0.5392156862745098,
+    "sens_invalid_as_miss_ci": [
+     0.44657550706526966,
+     0.6336633663366337
+    ],
+    "spec_invalid_as_error": 0.9693877551020408,
+    "sens_every_invalid_call_as_miss": 0.5392156862745098,
+    "n_claims_no_majority_unsupported": 5
+   },
+   "cot_s": {
+    "addition_base_same_claims": [
+     4,
+     31
+    ],
+    "addition_reasoning": [
+     8,
+     31
+    ],
+    "addition_diff": 0.12903225806451613,
+    "addition_diff_ci": [
+     0.0,
+     0.2857142857142857
+    ],
+    "addition_gained": 5,
+    "addition_lost": 1,
+    "addition_invalid_as_miss": [
+     8,
+     34
+    ],
+    "sens_invalid_as_miss": 0.5980392156862745,
+    "sens_invalid_as_miss_ci": [
+     0.504950495049505,
+     0.6923267326732672
+    ],
+    "spec_invalid_as_error": 1.0,
+    "sens_every_invalid_call_as_miss": 0.5751633986928104,
+    "n_claims_no_majority_unsupported": 3
+   }
+  }
+ },
+ "qwen25_7b": {
+  "thresholds": {
+   "base": -9.216988917676048,
+   "sys_alt": -8.463485384906113,
+   "rubric": -5.993477879182482,
+   "claim_first": -14.071511458812784,
+   "fewshot": -12.277552043524237
+  },
+  "reasoning": {
+   "cot_greedy": {
+    "addition_base_same_claims": [
+     17,
+     34
+    ],
+    "addition_reasoning": [
+     21,
+     34
+    ],
+    "addition_diff": 0.11764705882352944,
+    "addition_diff_ci": [
+     -0.05714285714285716,
+     0.2962962962962963
+    ],
+    "addition_gained": 7,
+    "addition_lost": 3,
+    "addition_invalid_as_miss": [
+     21,
+     34
+    ],
+    "sens_invalid_as_miss": 0.7843137254901961,
+    "sens_invalid_as_miss_ci": [
+     0.7058823529411765,
+     0.86
+    ],
+    "spec_invalid_as_error": 1.0,
+    "sens_every_invalid_call_as_miss": 0.7843137254901961,
+    "n_claims_no_majority_unsupported": 0
+   },
+   "cot_s": {
+    "addition_base_same_claims": [
+     17,
+     34
+    ],
+    "addition_reasoning": [
+     24,
+     34
+    ],
+    "addition_diff": 0.20588235294117652,
+    "addition_diff_ci": [
+     0.05125000000000004,
+     0.368421052631579
+    ],
+    "addition_gained": 8,
+    "addition_lost": 1,
+    "addition_invalid_as_miss": [
+     24,
+     34
+    ],
+    "sens_invalid_as_miss": 0.803921568627451,
+    "sens_invalid_as_miss_ci": [
+     0.73075,
+     0.88
+    ],
+    "spec_invalid_as_error": 1.0,
+    "sens_every_invalid_call_as_miss": 0.7908496732026142,
+    "n_claims_no_majority_unsupported": 0
+   }
+  }
+ }
+}
