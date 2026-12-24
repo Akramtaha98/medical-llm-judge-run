@@ -95,3 +95,6 @@ Append new entries; do not edit past ones.
 ## 2026-12-24: Correction to the manuscript's contribution statement
 - The submitted version credited Set B construction to Ahmed Mazin Jalal. This was wrong. The Set B edits were written by Fanan Hikmat Jasim, as recorded in the earlier entries.
 - The revised manuscript removes that role from the contribution statement and names Fanan Hikmat Jasim in the Acknowledgements. No data or results change.
+
+## 2026-12-24: Addendum to today's correction
+- The contributor who wrote the Set B edits has asked not to be named in the manuscript, so the Acknowledgements no longer name them. The contribution statement does not assign the Set B edits to any author. Earlier entries are unchanged.
