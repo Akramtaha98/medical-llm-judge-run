@@ -51,7 +51,20 @@ Set B (controlled pairs), reference condition: prompt P1, seed 17.
 | Conditions | 3 prompts x 3 seeds (17, 29, 43), temperature 0.3, plus a greedy arm |
 | Calls | 6,840 sampled and 2,280 greedy, all valid |
 | Statistics | Paired question-level stratified bootstrap, B = 2000 |
-| Protocol | Frozen 2026-11-26, Amendments 1 to 5 in `notes/` |
+| Protocol | Frozen 2026-11-26, Amendments 1 to 6 in `notes/` |
+
+## Added at revision (branch `revision-r1`)
+
+Post hoc, exploratory analyses requested in peer review. They are not part of the frozen protocol; see `notes/amendments_post_freeze.md`.
+
+| Files | Content |
+|---|---|
+| `code/run_revision.py`, `run_revision_h200.sh`, `data/runs_revision/` | Additional judge formulations on Set B |
+| `code/analysis_revision*.py`, `data/results_revision*.json`, `figs_r1/` | Their analysis and the ROC figure |
+| `code/analysis_matched.py`, `data/results_matched.json` | Judges and NLI verifiers at matched specificity |
+| `notes/medaesqa_plan.md`, `code/build_medaesqa_items.py`, `data/medaesqa/items.csv` | External medical check: plan and sample |
+| `code/run_medaesqa.py`, `run_medaesqa.sh`, `data/runs_medaesqa/` | MedAESQA judge runs |
+| `code/analysis_medaesqa.py`, `data/results_medaesqa.json` | MedAESQA results |
 
 ## Repository layout
 
