@@ -91,3 +91,7 @@ Append new entries; do not edit past ones.
 - Amendment 4 timing and the 17 refusal-type exclusions stated in the main Methods; study framed as controlled evaluation (Set B) plus descriptive Set A.
 - New scripts: code/run_exclusion_sensitivity.sh (judges on the 17 excluded claims, data/items_excluded17.csv), code/analysis_exclusion.py, code/fill_exclusion.py, code/build_mjaih_tex.py, code/build_mjaih_docx.py.
 - The judge run on the 17 excluded claims is done after the primary analysis and is reported as such.
+
+## 2026-12-24: Correction to the manuscript's contribution statement
+- The submitted version credited Set B construction to Ahmed Mazin Jalal. This was wrong. The Set B edits were written by Fanan Hikmat Jasim, as recorded in the earlier entries.
+- The revised manuscript removes that role from the contribution statement and names Fanan Hikmat Jasim in the Acknowledgements. No data or results change.
